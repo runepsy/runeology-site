@@ -18,10 +18,9 @@ a{color:inherit;text-decoration:none}
 .top svg{width:24px;height:24px}
 main{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;padding:80px 20px}
 .mark{position:relative;width:min(300px,64vw);aspect-ratio:1}
-.mark::before{content:"";position:absolute;inset:-35%;background:radial-gradient(closest-side,rgba(232,38,47,.35),rgba(232,38,47,.08) 55%,transparent);animation:glow 4s ease-in-out infinite}
-.mark svg{position:relative;width:100%;height:100%}
+.mark svg{position:relative;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 14px rgba(232,38,47,.45)) drop-shadow(0 0 42px rgba(232,38,47,.22));animation:glow 5s ease-in-out infinite}
 .stars{transform-origin:50px 50px;animation:pl 4s ease-in-out infinite}
-@keyframes glow{50%{opacity:.55;transform:scale(.92)}}
+@keyframes glow{50%{filter:drop-shadow(0 0 10px rgba(232,38,47,.3)) drop-shadow(0 0 28px rgba(232,38,47,.12))}}
 @keyframes pl{50%{opacity:.8}}
 .tag{margin-top:-30px;font:400 15px/1.4 Inter,Poppins,system-ui,sans-serif;color:#9a9ea8;letter-spacing:.06em;text-align:center}
 .links{display:flex;gap:18px}
