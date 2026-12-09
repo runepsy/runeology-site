@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PGRlZnM+PGZpbHRlciBpZD0ibGciIHg9Ii01MCUiIHk9Ii01MCUiIHdpZHRoPSIyMDAlIiBoZWlnaHQ9IjIwMCUiPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjAuNyIgcmVzdWx0PSJiIi8+PGZlTWVyZ2U+PGZlTWVyZ2VOb2RlIGluPSJiIi8+PGZlTWVyZ2VOb2RlIGluPSJTb3VyY2VHcmFwaGljIi8+PC9mZU1lcmdlPjwvZmlsdGVyPjxjbGlwUGF0aCBpZD0ibGd0YiI+PHJlY3QgeD0iNDMiIHk9IjE1IiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiLz48cmVjdCB4PSI0MyIgeT0iNzEiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIvPjwvY2xpcFBhdGg+PGNsaXBQYXRoIGlkPSJsZ2xyIj48cmVjdCB4PSIxNSIgeT0iNDMiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIvPjxyZWN0IHg9IjcxIiB5PSI0MyIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0Ii8+PC9jbGlwUGF0aD48L2RlZnM+PGVsbGlwc2UgY3g9IjUwIiBjeT0iNTAiIHJ4PSI0NSIgcnk9IjIyIiB0cmFuc2Zvcm09InJvdGF0ZSg0NSA1MCA1MCkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U0ZTZlYyIgc3Ryb2tlLXdpZHRoPSI0LjUiLz48ZWxsaXBzZSBjeD0iNTAiIGN5PSI1MCIgcng9IjQ1IiByeT0iMjIiIHRyYW5zZm9ybT0icm90YXRlKC00NSA1MCA1MCkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U0ZTZlYyIgc3Ryb2tlLXdpZHRoPSI0LjUiLz48ZyBjbGFzcz0ic3RhcnMiIGZpbGw9IiNlODI2MmYiIGZpbHRlcj0idXJsKCNsZykiPjxwYXRoIGQ9Ik0zOSAyOFE0MS4yIDM2LjggNTAgMzlRNDEuMiA0MS4yIDM5IDUwUTM2LjggNDEuMiAyOCAzOVEzNi44IDM2LjggMzkgMjhaIi8+PHBhdGggZD0iTTM5IDUwUTQxLjIgNTguOCA1MCA2MVE0MS4yIDYzLjIgMzkgNzJRMzYuOCA2My4yIDI4IDYxUTM2LjggNTguOCAzOSA1MFoiLz48cGF0aCBkPSJNNjEgMjhRNjMuMiAzNi44IDcyIDM5UTYzLjIgNDEuMiA2MSA1MFE1OC44IDQxLjIgNTAgMzlRNTguOCAzNi44IDYxIDI4WiIvPjxwYXRoIGQ9Ik02MSA1MFE2My4yIDU4LjggNzIgNjFRNjMuMiA2My4yIDYxIDcyUTU4LjggNjMuMiA1MCA2MVE1OC44IDU4LjggNjEgNTBaIi8+PC9nPjwvc3ZnPg==">
 <title>Runeology | Dark Psychology &amp; the Mind</title>
-<meta name="claude:search" content="The Runeology dark psychology site: a black page with an animated red-and-white logo, the typed tagline the mind behind the behaviour, social links and a books coming-soon section. Similar to a creator link-in-bio landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Inter:wght@400&display=swap" rel="stylesheet">
 <style>
@@ -15,8 +14,9 @@
 *{box-sizing:border-box;margin:0}
 html,body{height:100%;background:#000;color:#e9ebf0;font-family:Poppins,system-ui,sans-serif}
 a{color:inherit;text-decoration:none}
-.top{position:fixed;top:0;left:0;z-index:2;padding:22px;font:500 12px Poppins,sans-serif;letter-spacing:.32em;color:#c9ccd4;transition:color .25s}
-.top:hover{color:#fff}
+.top{position:fixed;top:0;left:0;z-index:2;padding:22px;font:500 12px Poppins,sans-serif;letter-spacing:.32em;color:#c9ccd4}
+.top span{animation:lt 8.5s linear infinite;animation-delay:calc(2.3s + var(--i)*70ms)}
+@keyframes lt{0%,7%,100%{color:#c9ccd4;text-shadow:none}3%{color:#fff;text-shadow:0 0 8px rgba(255,90,95,.75)}}
 .top svg{width:24px;height:24px}
 main{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;padding:80px 20px}
 .mark{position:relative;width:min(230px,56vw);aspect-ratio:1}
@@ -32,6 +32,9 @@ main{min-height:100svh;display:flex;flex-direction:column;align-items:center;jus
 @keyframes hb{0%,100%{opacity:.1}50%{opacity:.17}}
 @keyframes breath{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
 .tag{margin-top:-30px;min-height:1.4em;font:400 15px/1.4 Inter,Poppins,system-ui,sans-serif;color:#9a9ea8;letter-spacing:.06em;text-align:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.tag #tt b{font-weight:400;color:#fff;transition:text-shadow 1.2s}.tag #tt b.on{text-shadow:0 0 12px rgba(232,38,47,.55)}
+.tag #tt i{font-style:normal;color:#e8262f;opacity:.85}
 .caret{display:inline-block;width:1px;height:1.05em;margin-left:3px;vertical-align:-2px;background:#e8262f;animation:blink .8s steps(1) infinite}
 .caret.done{animation:blink .8s steps(1) 3,fade .4s 2.4s forwards}
 @keyframes blink{50%{opacity:0}}@keyframes fade{to{opacity:0}}
@@ -46,24 +49,23 @@ main{min-height:100svh;display:flex;flex-direction:column;align-items:center;jus
 .biz{margin-top:-24px;text-align:center;font:500 13px/1.4 Poppins,system-ui,sans-serif;color:#7d808a;letter-spacing:.02em}
 .biz a{color:#c9ccd4}.biz a:hover{color:#e8262f}
 @media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.stars,.halo,.links,.biz{opacity:1;transform:none}.draw ellipse{stroke-dashoffset:0}}
-.bookbtn{display:inline-flex;align-items:center;gap:10px;margin-top:-20px;padding:12px 20px;border:1px solid #26272c;border-radius:14px;font:600 13px Poppins,sans-serif;letter-spacing:.16em;opacity:0;transform:translateY(10px);animation:up .7s ease-out 2.6s forwards;transition:border-color .25s,box-shadow .25s}
-.bookbtn i{font-style:normal;font-weight:500;letter-spacing:.04em;color:#e8262f;font-size:12px}
-.bookbtn:hover,.bookbtn:focus-visible{border-color:#e8262f;box-shadow:0 0 10px rgba(232,38,47,.25);outline:none}
-.book{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:20px 20px 110px;text-align:center}
-.cover{width:min(200px,52vw);aspect-ratio:2/3;border:1px solid #26272c;border-radius:4px 10px 10px 4px;background:linear-gradient(160deg,#111114,#000 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;box-shadow:0 0 40px rgba(232,38,47,.12)}
-.cover svg{width:44%}
-.cover b{font:600 11px Poppins,sans-serif;letter-spacing:.3em;color:#9a9ea8}
-.book h2{font:600 clamp(24px,6vw,32px)/1.15 Poppins,sans-serif}
-.book p{max-width:28em;font:400 15px/1.6 Inter,Poppins,sans-serif;color:#9a9ea8}
-.book .soon{font:500 12px Poppins,sans-serif;letter-spacing:.2em;color:#e8262f}
-.toplink{position:fixed;top:0;right:0;z-index:2;padding:22px;font:500 12px Poppins,sans-serif;letter-spacing:.32em;color:#7d808a;opacity:0;animation:up .7s ease-out 2.6s forwards;transition:color .25s}
-.toplink:hover,.toplink:focus-visible{color:#e8262f;outline:none}
-@media (prefers-reduced-motion:reduce){.toplink{opacity:1}.bookbtn{opacity:1;transform:none}}
+
+html,body{background:#020001}
+body{background:radial-gradient(ellipse 75% 50% at 50% 54%,#160306 0%,#080102 45%,#020001 100%) fixed}
+#em{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.vig{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.85) 100%)}
+.grain{position:fixed;inset:-50%;z-index:1;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr .9s steps(4) infinite}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+main{position:relative;z-index:2}
+.top{z-index:3}
+.mark::before{content:"";position:absolute;inset:-30%;border-radius:50%;background:radial-gradient(circle,rgba(232,38,47,.16),transparent 65%);animation:hb2 8.5s ease-in-out infinite;z-index:-1}
+@keyframes hb2{0%,100%{opacity:.6;transform:scale(.95)}50%{opacity:1;transform:scale(1.05)}}
+@media (prefers-reduced-motion:reduce){.grain{animation:none}}
 </style>
 </head>
 <body>
-<a class="top" href="#" aria-label="Runeology">RUNEOLOGY</a>
-<a class="toplink" href="#book">BOOKS</a>
+<canvas id="em" aria-hidden="true"></canvas><div class="vig"></div><div class="grain"></div>
+<a class="top" href="#" aria-label="Runeology"><span style="--i:0">R</span><span style="--i:1">U</span><span style="--i:2">N</span><span style="--i:3">E</span><span style="--i:4">O</span><span style="--i:5">L</span><span style="--i:6">O</span><span style="--i:7">G</span><span style="--i:8">Y</span></a>
 <main>
   <div class="mark">
     <svg viewBox="0 0 100 100" aria-hidden="true" overflow="visible">
@@ -75,27 +77,50 @@ main{min-height:100svh;display:flex;flex-direction:column;align-items:center;jus
     <g class="sweep"><ellipse cx="50" cy="50" rx="45" ry="22" transform="rotate(45 50 50)" fill="none" stroke="url(#sw)" stroke-width="4.6"/><ellipse cx="50" cy="50" rx="45" ry="22" transform="rotate(-45 50 50)" fill="none" stroke="url(#sw)" stroke-width="4.6"/><g fill="url(#sw)" opacity=".55"><path d="M39 28Q41.2 36.8 50 39Q41.2 41.2 39 50Q36.8 41.2 28 39Q36.8 36.8 39 28Z"/><path d="M39 50Q41.2 58.8 50 61Q41.2 63.2 39 72Q36.8 63.2 28 61Q36.8 58.8 39 50Z"/><path d="M61 28Q63.2 36.8 72 39Q63.2 41.2 61 50Q58.8 41.2 50 39Q58.8 36.8 61 28Z"/><path d="M61 50Q63.2 58.8 72 61Q63.2 63.2 61 72Q58.8 63.2 50 61Q58.8 58.8 61 50Z"/></g></g>
     </svg>
   </div>
-  <p class="tag" data-t="the mind behind the behaviour"><span id="tt"></span><i class="caret"></i></p>
+  <p class="tag" data-t="see what others miss"><span id="tt" aria-hidden="true"></span><span class="sr">see what others miss</span></p>
   <nav class="links" aria-label="Social links">
     <a href="https://www.tiktok.com/@runeology" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.4V6.7a4.5 4.5 0 0 1-4.4-4.7Z"/></svg></a>
     <a href="https://www.instagram.com/runepsy" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM12 2c-2.7 0-3 0-4.1.1C4.3 2.2 2.2 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.6 2.2 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.1 5.7-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.6-2.2-5.7-5.8-5.8C15 2 14.7 2 12 2Zm0 1.8c2.7 0 3 0 4 .1 2.6.1 3.9 1.4 4 4 .1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.6-1.4 3.9-4 4-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.6-.1-3.9-1.4-4-4-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.6 1.4-3.9 4-4 1-.1 1.3-.1 4-.1Z"/></svg></a>
     <a href="mailto:runeology@icloud.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.4V17h16V7.4l-8 5.3-8-5.3ZM5.6 7 12 11.2 18.4 7H5.6Z"/></svg></a>
   </nav>
-  <a class="bookbtn" href="#book">BOOKS <i>coming soon</i></a>
   <p class="biz">Business: <a href="mailto:runeology@icloud.com">runeology@icloud.com</a></p>
 </main>
-<section class="book" id="book">
-  <div class="cover"><svg viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="50" rx="45" ry="22" transform="rotate(45 50 50)" fill="none" stroke="#e4e6ec" stroke-width="4.5"/><ellipse cx="50" cy="50" rx="45" ry="22" transform="rotate(-45 50 50)" fill="none" stroke="#e4e6ec" stroke-width="4.5"/><g fill="#e8262f"><path d="M39 28Q41.2 36.8 50 39Q41.2 41.2 39 50Q36.8 41.2 28 39Q36.8 36.8 39 28Z"/><path d="M39 50Q41.2 58.8 50 61Q41.2 63.2 39 72Q36.8 63.2 28 61Q36.8 58.8 39 50Z"/><path d="M61 28Q63.2 36.8 72 39Q63.2 41.2 61 50Q58.8 41.2 50 39Q58.8 36.8 61 28Z"/><path d="M61 50Q63.2 58.8 72 61Q63.2 63.2 61 72Q58.8 63.2 50 61Q58.8 58.8 61 50Z"/></g></svg><b>RUNEOLOGY</b></div>
-  <p class="soon">COMING SOON · AMAZON KINDLE</p>
-  <h2>The first Runeology book</h2>
-  <p>Everything the videos can't fit into 60 seconds. Get told the day it drops.</p>
-  <a class="bookbtn" style="margin-top:0;animation:none;opacity:1;transform:none" href="mailto:runeology@icloud.com?subject=Notify%20me%20about%20the%20book">NOTIFY ME</a>
-</section>
 <script>
 {
-const el=document.getElementById('tt'),p=el.parentNode,t=p.dataset.t,c=p.querySelector('.caret');
+const el=document.getElementById('tt'),t=el.parentNode.dataset.t,G='abcdefghijklmnopqrstuvwxyz#%*/<>';
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(reduce){el.textContent=t;c.remove()}else{let i=0;setTimeout(function step(){el.textContent=t.slice(0,++i);if(i<t.length)setTimeout(step,38);else c.classList.add('done')},1600)}
+const rg=()=>G[Math.random()*G.length|0];
+const draw=(m)=>{let o='';for(let i=0;i<t.length;i++){const c=t[i],v=m[i];
+  o+=(i===0?'<b>':'')+(v===1?'<i>'+rg()+'</i>':v===2?'&nbsp;':c)+(i===2?'</b>':'')}el.innerHTML=o};
+const done=[...t].map(()=>0);
+function glitch(){
+  const idx=[...t].map((c,i)=>i).filter(i=>t[i]!==' ').sort(()=>Math.random()-.5).slice(0,2+(Math.random()*4|0));
+  const end=performance.now()+260+Math.random()*420;
+  const f=ts=>{const m=done.slice();if(ts<end){idx.forEach(i=>m[i]=1);draw(m);requestAnimationFrame(f)}else{draw(done);pulse()}};
+  requestAnimationFrame(f);setTimeout(glitch,3800+Math.random()*3200)}
+function pulse(){const b=el.querySelector('b');if(b){b.classList.add('on');setTimeout(()=>b.classList.remove('on'),1300)}}
+if(reduce){draw(done)}else{
+  const lock=[...t].map((c,i)=>c===' '?0:500+i*55+Math.random()*260);let t0;
+  const tick=ts=>{t0??=ts;const e=ts-t0,m=[];let fin=true;
+    for(let i=0;i<t.length;i++){if(t[i]===' '||e>=lock[i]){m.push(0)}else{fin=false;m.push(e>lock[i]-500?1:2)}}
+    draw(m);if(fin){pulse();setTimeout(glitch,3500)}else requestAnimationFrame(tick)};
+  setTimeout(()=>requestAnimationFrame(tick),1300)}
+}
+</script>
+<script>
+{
+const cv=document.getElementById('em'),g=cv.getContext('2d');let dpr=1,Wd=0,Ht=0,P=[];
+const size=()=>{dpr=Math.min(devicePixelRatio||1,2);Wd=innerWidth;Ht=innerHeight;cv.width=Wd*dpr;cv.height=Ht*dpr;g.setTransform(dpr,0,0,dpr,0,0)};
+size();addEventListener('resize',size);
+for(let i=0;i<70;i++)P.push({x:Math.random()*Wd,y:Math.random()*Ht,r:.6+Math.random()*1.8,v:.08+Math.random()*.35,d:Math.random()*6.28,red:Math.random()<.55});
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const loop=ts=>{
+  g.clearRect(0,0,Wd,Ht);
+  for(const p of P){p.y-=p.v;p.x+=Math.sin(ts/1600+p.d)*.25;if(p.y<-10){p.y=Ht+10;p.x=Math.random()*Wd}
+    const f=.35+.65*Math.abs(Math.sin(ts/900+p.d));g.beginPath();g.arc(p.x,p.y,p.r,0,6.28);
+    g.fillStyle=p.red?'rgba(232,38,47,'+(.55*f)+')':'rgba(220,222,230,'+(.28*f)+')';g.shadowBlur=p.red?8:0;g.shadowColor='#e8262f';g.fill()}
+  if(!reduce)requestAnimationFrame(loop)};
+requestAnimationFrame(loop);
 }
 </script>
 </body>
