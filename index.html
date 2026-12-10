@@ -237,6 +237,13 @@ button.cv:focus-visible{outline:none}
 @keyframes drift{0%,100%{transform:translateY(0) rotate(0) scale(1)}25%{transform:translateY(-4px) rotate(2deg) scale(1.015)}50%{transform:translateY(-6px) rotate(0) scale(1.03)}75%{transform:translateY(-3px) rotate(-2deg) scale(1.015)}}
 @media (prefers-reduced-motion:reduce){.mark{animation:none}}
 @media (prefers-reduced-motion:reduce){.orbs{display:none}}
+@media(min-width:821px){
+  .stage{align-content:center;min-height:100svh}
+  .mark{width:clamp(84px,11vh,120px)}
+  .shelf{max-width:900px;gap:72px}
+  .shelf .cv{width:clamp(150px,24vh,250px);margin-bottom:16px}
+  .shelf h2{font-size:clamp(26px,3.4vh,32px)}
+}
 </style>
 </head>
 <body>
