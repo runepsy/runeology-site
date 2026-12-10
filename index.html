@@ -238,7 +238,10 @@ button.cv:focus-visible{outline:none}
 @media (prefers-reduced-motion:reduce){.rq2{opacity:1;animation:none}}
 .orbs{opacity:0;animation:fade 1s ease-out 2.4s forwards}
 @keyframes fade{to{opacity:1}}
-.mark{perspective:600px}.mark>svg{transition:transform .2s ease-out;transform-style:preserve-3d;will-change:transform}
+.mark{perspective:600px}.mark>svg{transition:transform .2s ease-out;transform-style:preserve-3d;will-change:transform;animation:none;filter:drop-shadow(0 0 6px rgba(232,38,47,.45)) drop-shadow(0 0 16px rgba(232,38,47,.22))}
+.mark{animation:drift 10s ease-in-out 2.3s infinite}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(0) scale(1)}25%{transform:translateY(-4px) rotate(2deg) scale(1.015)}50%{transform:translateY(-6px) rotate(0) scale(1.03)}75%{transform:translateY(-3px) rotate(-2deg) scale(1.015)}}
+@media (prefers-reduced-motion:reduce){.mark{animation:none}}
 @media (prefers-reduced-motion:reduce){.orbs{display:none}}
 </style>
 </head>
