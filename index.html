@@ -89,7 +89,7 @@ main{min-height:0;padding:0;gap:34px;justify-content:center}
 .buy a{flex:1 1 160px;max-width:220px;display:flex;flex-direction:column;justify-content:center;min-height:56px;padding:9px 16px;border:1px solid #2c2a26;border-radius:12px;transition:border-color .25s,box-shadow .25s,transform .25s}
 .buy a b{font:600 14px Poppins,sans-serif;color:#efebe3}
 .buy a small{margin-top:2px;font:500 12px Inter,sans-serif;color:#8b8f99}
-.buy a.main{border-color:#d9b36a}.buy a.soon{cursor:default}
+.buy a.main{border-color:#d9b36a}.buy a.soon{cursor:pointer}
 .buy a:not(.soon):hover{transform:translateY(-2px);box-shadow:0 0 14px rgba(217,179,106,.25)}
 .ku{margin-top:12px;font:400 12px Inter,sans-serif;color:#6f727b}
 @media(max-width:820px){
@@ -175,8 +175,8 @@ button.cv:focus-visible{outline:none}
     <p class="ds">The loudest person in the room is rarely the one moving it. 135 dark truths about human nature, one per page.</p>
     <p class="rq" id="rq" aria-live="off">“Uncertain love binds harder than certain love ever could.”</p>
     <div class="buy">
-      <a class="soon main" aria-disabled="true"><b>Get Kindle — £4.99</b><small>Coming soon</small></a>
-      <a class="soon" aria-disabled="true"><b>Buy Paperback — £9.99</b><small>Coming soon</small></a>
+      <a class="soon main" href="#" role="button"><b>Get Kindle — £4.99</b></a>
+      <a class="soon" href="#" role="button"><b>Buy Paperback — £9.99</b></a>
     </div>
     <p class="ku">Free with Kindle Unlimited · <button class="rs" id="rs" type="button">Read a sample</button></p>
   </div>
@@ -187,7 +187,7 @@ button.cv:focus-visible{outline:none}
 <div class="smp" id="smp" role="dialog" aria-modal="true" aria-label="Sample pages from The Quiet Hand" hidden>
 <div class="smp-in">
 <button class="smp-x" id="smpx" aria-label="Close">×</button>
-<div class="smp-track" id="smpt"><article class="pg"><p class="pn">085</p><h3>FLOOD</h3><i class="rl"></i><p class="tg">Sudden, total affection is sometimes a strategy.</p><p>Too much, too soon, is not always love. Sometimes it is a flood meant to sweep you away.</p><p>Constant attention. Lavish praise. Talk of destiny within days. A rush of devotion so overwhelming that doubting it feels cruel. The target feels seen as never before, and that feeling becomes the hook.</p><p>The flood builds attachment faster than judgement can form. It creates a debt of gratitude. And it sets a standard of warmth that can later be withdrawn, so the target spends months, even years, chasing the return of the person they met at the start.</p><p>Genuine affection grows at a pace that leaves room for thought. It survives the word “slow down”. Strategic affection hates that word, because time is exactly what it cannot afford.</p><p class="en">When it is too much, too soon, ask what the speed is covering.</p></article><article class="pg tz"><p class="pn">ALSO INSIDE</p><h3>LOCKED</h3><i class="rl"></i><ul><li><span>003</span><b>Script</b><em>The reason arrives after the decision, wearing its clothes.</em></li><li><span>093</span><b>Gate</b><em>Power rarely sits on the throne. It stands at the door.</em></li><li><span>101</span><b>Slot</b><em>Nothing binds like a reward that might not come.</em></li><li><span>123</span><b>Conviction</b><em>The best liars believe themselves first.</em></li><li><span>133</span><b>Ghost</b><em>Most people are haunted by things that never happened.</em></li></ul></article><article class="pg last"><p class="pn">THE QUIET HAND</p><h3>134 MORE</h3><i class="rl"></i><p class="tg">One truth per page. Read in order, or open anywhere.</p><a class="soon smp-buy" aria-disabled="true"><b>Get Kindle — £4.99</b><small>coming soon</small></a></article></div>
+<div class="smp-track" id="smpt"><article class="pg"><p class="pn">085</p><h3>FLOOD</h3><i class="rl"></i><p class="tg">Sudden, total affection is sometimes a strategy.</p><p>Too much, too soon, is not always love. Sometimes it is a flood meant to sweep you away.</p><p>Constant attention. Lavish praise. Talk of destiny within days. A rush of devotion so overwhelming that doubting it feels cruel. The target feels seen as never before, and that feeling becomes the hook.</p><p>The flood builds attachment faster than judgement can form. It creates a debt of gratitude. And it sets a standard of warmth that can later be withdrawn, so the target spends months, even years, chasing the return of the person they met at the start.</p><p>Genuine affection grows at a pace that leaves room for thought. It survives the word “slow down”. Strategic affection hates that word, because time is exactly what it cannot afford.</p><p class="en">When it is too much, too soon, ask what the speed is covering.</p></article><article class="pg tz"><p class="pn">ALSO INSIDE</p><h3>LOCKED</h3><i class="rl"></i><ul><li><span>003</span><b>Script</b><em>The reason arrives after the decision, wearing its clothes.</em></li><li><span>093</span><b>Gate</b><em>Power rarely sits on the throne. It stands at the door.</em></li><li><span>101</span><b>Slot</b><em>Nothing binds like a reward that might not come.</em></li><li><span>123</span><b>Conviction</b><em>The best liars believe themselves first.</em></li><li><span>133</span><b>Ghost</b><em>Most people are haunted by things that never happened.</em></li></ul></article><article class="pg last"><p class="pn">THE QUIET HAND</p><h3>134 MORE</h3><i class="rl"></i><p class="tg">One truth per page. Read in order, or open anywhere.</p><a class="soon smp-buy" href="#" role="button"><b>Get Kindle — £4.99</b><small>on Amazon</small></a></article></div>
 <div class="smp-nav"><button id="smpp" aria-label="Previous page">‹</button><span id="smpc">1 / 3</span><button id="smpn" aria-label="Next page">›</button></div>
 </div></div>
 <script>
@@ -234,6 +234,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{el.c
 {
 const A='runeology@icloud.com',t=document.getElementById('toast');let h;
 const show=m=>{t.innerHTML=m;t.classList.add('on');clearTimeout(h);h=setTimeout(()=>t.classList.remove('on'),3200)};
+document.querySelectorAll('.buy a.soon,.smp-buy').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();show('Out on Amazon in the next few days')}));
 document.querySelectorAll('a[href^="mailto:"]').forEach(a=>a.addEventListener('click',()=>{
   const done=()=>show('Email copied · <b>'+A+'</b>');
   try{navigator.clipboard.writeText(A).then(done,()=>show('Email us at <b>'+A+'</b>'))}catch(e){show('Email us at <b>'+A+'</b>')}
