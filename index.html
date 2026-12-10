@@ -236,6 +236,10 @@ button.cv:focus-visible{outline:none}
 .rq2.out{opacity:0!important;animation:none}
 @media(max-width:820px){.rq2 .q{font-size:14px}}
 @media (prefers-reduced-motion:reduce){.rq2{opacity:1;animation:none}}
+.orbs{opacity:0;animation:fade 1s ease-out 2.4s forwards}
+@keyframes fade{to{opacity:1}}
+.mark{perspective:600px}.mark>svg{transition:transform .2s ease-out;transform-style:preserve-3d;will-change:transform}
+@media (prefers-reduced-motion:reduce){.orbs{display:none}}
 </style>
 </head>
 <body>
@@ -251,7 +255,7 @@ button.cv:focus-visible{outline:none}
       <g class="rb"><g class="draw d2"><ellipse pathLength="1" cx="50" cy="50" rx="45" ry="22" transform="rotate(-45 50 50)" fill="none" stroke="#d4d7df" stroke-width="4.5"/></g></g>
       <g class="stars" fill="#e8262f"><path d="M39 28Q41.2 36.8 50 39Q41.2 41.2 39 50Q36.8 41.2 28 39Q36.8 36.8 39 28Z"/><path d="M39 50Q41.2 58.8 50 61Q41.2 63.2 39 72Q36.8 63.2 28 61Q36.8 58.8 39 50Z"/><path d="M61 28Q63.2 36.8 72 39Q63.2 41.2 61 50Q58.8 41.2 50 39Q58.8 36.8 61 28Z"/><path d="M61 50Q63.2 58.8 72 61Q63.2 63.2 61 72Q58.8 63.2 50 61Q58.8 58.8 61 50Z"/></g>
     <g class="sweep"><ellipse cx="50" cy="50" rx="45" ry="22" transform="rotate(45 50 50)" fill="none" stroke="url(#sw)" stroke-width="4.6"/><ellipse cx="50" cy="50" rx="45" ry="22" transform="rotate(-45 50 50)" fill="none" stroke="url(#sw)" stroke-width="4.6"/><g fill="url(#sw)" opacity=".55"><path d="M39 28Q41.2 36.8 50 39Q41.2 41.2 39 50Q36.8 41.2 28 39Q36.8 36.8 39 28Z"/><path d="M39 50Q41.2 58.8 50 61Q41.2 63.2 39 72Q36.8 63.2 28 61Q36.8 58.8 39 50Z"/><path d="M61 28Q63.2 36.8 72 39Q63.2 41.2 61 50Q58.8 41.2 50 39Q58.8 36.8 61 28Z"/><path d="M61 50Q63.2 58.8 72 61Q63.2 63.2 61 72Q58.8 63.2 50 61Q58.8 58.8 61 50Z"/></g></g>
-    </svg>
+    <defs><filter id="og" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#og)" class="orbs"><g transform="rotate(45 50 50)" class="orb"><circle r="2.3" fill="#ff2a36" opacity="1"><animateMotion dur="4.2s" begin="2.400s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle><circle r="1.9" fill="#ff2a36" opacity="0.55"><animateMotion dur="4.2s" begin="2.445s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle><circle r="1.5" fill="#ff2a36" opacity="0.32"><animateMotion dur="4.2s" begin="2.490s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle><circle r="0.85" fill="#fff" opacity="0.18"><animateMotion dur="4.2s" begin="2.535s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle><circle r="0.6" fill="#fff" opacity="0.1"><animateMotion dur="4.2s" begin="2.580s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle></g><g transform="rotate(-45 50 50)" class="orb"><circle r="2.3" fill="#ff2a36" opacity="1"><animateMotion dur="5.3s" begin="3.100s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle><circle r="1.9" fill="#ff2a36" opacity="0.55"><animateMotion dur="5.3s" begin="3.145s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle><circle r="1.5" fill="#ff2a36" opacity="0.32"><animateMotion dur="5.3s" begin="3.190s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle><circle r="0.85" fill="#fff" opacity="0.18"><animateMotion dur="5.3s" begin="3.235s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle><circle r="0.6" fill="#fff" opacity="0.1"><animateMotion dur="5.3s" begin="3.280s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle></g></g></svg>
   </div>
   <nav class="links" aria-label="Social links">
     <a href="https://www.tiktok.com/@runeology" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.4V6.7a4.5 4.5 0 0 1-4.4-4.7Z"/></svg></a>
@@ -350,6 +354,17 @@ const el=document.getElementById('rq2'),q=el.querySelector('.q'),src=el.querySel
 const dur=t=>Math.min(7000,2600+t.split(' ').length*230);
 const next=()=>{el.classList.add('out');setTimeout(()=>{i=(i+1)%Q.length;q.textContent='“'+Q[i][0]+'”';src.textContent=Q[i][1];el.classList.remove('out');el.style.opacity=1;setTimeout(next,dur(Q[i][0]))},600)};
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setTimeout(next,3000+dur(Q[0][0]));
+}
+</script>
+<script>
+{
+const sv=document.querySelector('.mark>svg');if(sv&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+let tx=0,ty=0,cx=0,cy=0,last=0;
+addEventListener('pointermove',e=>{const r=sv.getBoundingClientRect(),mx=r.left+r.width/2,my=r.top+r.height/2;tx=Math.max(-1,Math.min(1,(e.clientX-mx)/(innerWidth/2)));ty=Math.max(-1,Math.min(1,(e.clientY-my)/(innerHeight/2)));last=performance.now()},{passive:true});
+addEventListener('deviceorientation',e=>{if(e.gamma==null)return;tx=Math.max(-1,Math.min(1,e.gamma/30));ty=Math.max(-1,Math.min(1,(e.beta-45)/30));last=performance.now()},{passive:true});
+const loop=ts=>{if(ts-last>3000){tx=Math.sin(ts/2600)*.35;ty=Math.cos(ts/3400)*.25}
+cx+=(tx-cx)*.07;cy+=(ty-cy)*.07;sv.style.transform='rotateY('+(cx*16).toFixed(2)+'deg) rotateX('+(-cy*16).toFixed(2)+'deg)';requestAnimationFrame(loop)};
+requestAnimationFrame(loop)}
 }
 </script>
 </body>
