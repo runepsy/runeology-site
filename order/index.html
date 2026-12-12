@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Order details | Runeology Studio</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:#050506;color:#e9ebf0;font-family:Inter,system-ui,sans-serif}
+.hd{display:flex;align-items:center;gap:12px;padding:16px 22px}
+.hd a{display:flex;align-items:center;gap:12px;text-decoration:none;color:#e9ebf0}
+.hd svg{width:38px;height:38px;filter:drop-shadow(0 0 6px rgba(232,38,47,.45))}
+.hd b{font:600 13px Poppins,sans-serif;letter-spacing:.34em}
+main{max-width:760px;margin:0 auto;padding:30px 20px 60px}
+.ok{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid #1f4d3c;border-radius:999px;background:#07140f;font:600 11px Inter,sans-serif;letter-spacing:.2em;color:#45f2c4}
+.ok i{width:8px;height:8px;border-radius:50%;background:#45f2c4;box-shadow:0 0 8px #45f2c4}
+h1{margin:18px 0 0;font:600 clamp(26px,4.4vw,38px)/1.15 Poppins,sans-serif;color:#f2f3f7}
+.lede{margin:12px 0 0;font:400 15px/1.6 Inter,sans-serif;color:#9a9ea8}
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:26px 0 0;padding:0;list-style:none}
+.tips li{padding:14px 16px;border:1px solid #1d1e23;border-radius:14px;background:#08080a;font:400 13px/1.5 Inter,sans-serif;color:#9a9ea8}
+.tips b{display:block;margin-bottom:3px;font:600 13px Poppins,sans-serif;color:#eef0f5}
+.card{margin-top:28px;padding:22px 20px 8px;border-radius:20px;background:#fff;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.alt{margin:16px 0 0;text-align:center;font:400 13px Inter,sans-serif;color:#7d808a}
+.alt a{color:#e9ebf0}
+footer{padding:30px 12px 36px;text-align:center;font:500 10px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#55575e}
+footer a{color:#8d909a;text-decoration:none}
+@media(max-width:640px){.tips{grid-template-columns:1fr}.card{padding:16px 12px 4px;border-radius:16px}}
+</style></head><body>
+<header class="hd"><a href="/" aria-label="Runeology home">
+<svg viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="50" rx="45" ry="22" transform="rotate(45 50 50)" fill="none" stroke="#d4d7df" stroke-width="5"/><ellipse cx="50" cy="50" rx="45" ry="22" transform="rotate(-45 50 50)" fill="none" stroke="#d4d7df" stroke-width="5"/><g fill="#e8262f"><path d="M39 28Q41.2 36.8 50 39Q41.2 41.2 39 50Q36.8 41.2 28 39Q36.8 36.8 39 28Z"/><path d="M39 50Q41.2 58.8 50 61Q41.2 63.2 39 72Q36.8 63.2 28 61Q36.8 58.8 39 50Z"/><path d="M61 28Q63.2 36.8 72 39Q63.2 41.2 61 50Q58.8 41.2 50 39Q58.8 36.8 61 28Z"/><path d="M61 50Q63.2 58.8 72 61Q63.2 63.2 61 72Q58.8 63.2 50 61Q58.8 58.8 61 50Z"/></g></svg>
+<b>RUNEOLOGY</b></a></header>
+<main>
+  <span class="ok"><i></i>PAYMENT RECEIVED</span>
+  <h1>Thanks! Now tell us about your video</h1>
+  <p class="lede">Fill in the form below and we'll start on your video. You'll get a confirmation email from Stripe, and your finished video by email within 3–5 days.</p>
+  <ul class="tips">
+    <li><b>Bought a pack?</b>Submit this form once for each video, with one script each time.</li>
+    <li><b>Your own voice?</b>Upload an MP3 or M4A under 10 MB, recorded somewhere quiet.</li>
+    <li><b>Use the same email</b>as at checkout, so we can match your order.</li>
+  </ul>
+  <div class="card">
+    <iframe data-tally-src="https://tally.so/embed/8NdeBr?alignLeft=1&hideTitle=1&dynamicHeight=1" loading="lazy" width="100%" height="1600" frameborder="0" marginheight="0" marginwidth="0" title="Runeology Studio order form"></iframe>
+  </div>
+  <p class="alt">Form not loading? <a href="https://tally.so/r/8NdeBr">Open it here</a> · Questions? <a href="mailto:runeology@icloud.com">runeology@icloud.com</a></p>
+</main>
+<footer>© 2026 Runeology · <a href="/">Back to home</a></footer>
+<script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){e.src=e.dataset.tallySrc}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}</script>
+</body></html>
