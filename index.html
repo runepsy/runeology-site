@@ -587,7 +587,7 @@ requestAnimationFrame(loop)}
 </script>
 <script>
 {
-const INAPP=/TikTok|musical_ly|Bytedance|BytedanceWebview|Instagram|FBAN|FBAV|FB_IAB|Snapchat/i.test(navigator.userAgent);
+const INAPP=false;
 if(INAPP){document.documentElement.classList.add('inapp');
   document.querySelectorAll('.cf .cfs video').forEach(v=>{const im=document.createElement('img');im.className='vimg';im.alt='';im.dataset.k=v.dataset.k;im.src=`studio/${v.dataset.k}_v.webp`;
     im.play=()=>Promise.resolve();im.pause=()=>{};im.load=()=>{};im.paused=false;v.replaceWith(im)});
