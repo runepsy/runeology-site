@@ -465,6 +465,8 @@ main{gap:12px!important}
 .ct a.tg:hover{border-color:#2aabee!important}.ct a.tg:hover svg{fill:#2aabee!important}
 .ct a.tg svg{width:17px!important;height:17px!important;fill:#e9ebf0!important}
 @media(max-width:820px){.sl.tr.ct{top:10px!important;right:12px!important}}
+.cf .cfs video{pointer-events:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.cf{-webkit-user-select:none;user-select:none}
 </style>
 </head>
 <body>
@@ -495,9 +497,9 @@ main{gap:12px!important}
   <p class="lede">Send your script. Get a finished, voiced video with a character in your style, ready for TikTok, Reels and YouTube.</p>
   <div class="sz" role="group" aria-label="Video size"><button class="on" data-o="v">Vertical 9:16</button><button data-o="h">Landscape 16:9</button></div>
   <div class="cf" aria-roledescription="carousel">
-    <div class="cfs" style="--c:#ff4757" data-name="VEX" data-tag="Bold · confident · fun"><video data-k="vex" src="studio/vex_v.mp4" poster="studio/vex_v.jpg" muted autoplay loop playsinline webkit-playsinline preload="auto"></video><span class="bd"><i></i>VEX</span></div>
-    <div class="cfs" style="--c:#45f2c4" data-name="PIP" data-tag="Smart · techy · upbeat"><video data-k="pip" src="studio/pip_v.mp4" poster="studio/pip_v.jpg" muted autoplay loop playsinline webkit-playsinline preload="auto"></video><span class="bd"><i></i>PIP</span></div>
-    <div class="cfs" style="--c:#e08cff" data-name="ECHO" data-tag="Dreamy · calm · cosmic"><video data-k="echo" src="studio/echo_v.mp4" poster="studio/echo_v.jpg" muted autoplay loop playsinline webkit-playsinline preload="auto"></video><span class="bd"><i></i>ECHO</span></div>
+    <div class="cfs" style="--c:#ff4757" data-name="VEX" data-tag="Bold · confident · fun"><video data-k="vex" src="studio/vex_v.mp4" poster="studio/vex_v.jpg" muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback x-webkit-airplay="deny" preload="auto"></video><span class="bd"><i></i>VEX</span></div>
+    <div class="cfs" style="--c:#45f2c4" data-name="PIP" data-tag="Smart · techy · upbeat"><video data-k="pip" src="studio/pip_v.mp4" poster="studio/pip_v.jpg" muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback x-webkit-airplay="deny" preload="auto"></video><span class="bd"><i></i>PIP</span></div>
+    <div class="cfs" style="--c:#e08cff" data-name="ECHO" data-tag="Dreamy · calm · cosmic"><video data-k="echo" src="studio/echo_v.mp4" poster="studio/echo_v.jpg" muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback x-webkit-airplay="deny" preload="auto"></video><span class="bd"><i></i>ECHO</span></div>
     <button class="arr l" data-d="-1" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arr r" data-d="1" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
     <button class="snd" type="button" aria-label="Sound on"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 8.5l5 7M21 8.5l-5 7"/></svg></button>
   </div>
@@ -581,7 +583,7 @@ const sts=document.querySelector('.sts'),lb=document.querySelector('.lb');
 function setSrc(){S.forEach(s=>{const v=s.querySelector('video'),k=v.dataset.k,u=`studio/${k}_${O}.mp4`;if(v.getAttribute('src')===u)return;v.poster=`studio/${k}_${O}.jpg`;v.src=u;v.load()})}
 function stills(){const s=S[i],k=s.querySelector('video').dataset.k;sts.style.setProperty('--c',s.style.getPropertyValue('--c'));
   sts.innerHTML=['v0','v1','h0','h1'].map(x=>`<button data-f="studio/${k}_${x}.jpg" aria-label="Open still"><img src="studio/${k}_${x}_t.jpg" alt="${s.dataset.name} still" loading="lazy"></button>`).join('');
-  sts.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{lb.querySelector('img').src=b.dataset.f;lb.hidden=false}))}
+  sts.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{if(Date.now()-(window.__swT||0)<600)return;lb.querySelector('img').src=b.dataset.f;lb.hidden=false}))}
 lb.addEventListener('click',()=>{lb.hidden=true});addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true});
 document.querySelectorAll('.sz button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.o===O)return;O=b.dataset.o;
   document.querySelectorAll('.sz button').forEach(x=>x.classList.toggle('on',x===b));cf.classList.toggle('h',O==='h');setSrc();lay()}));
@@ -592,8 +594,9 @@ function lay(){S.forEach((s,k)=>{let d=((k-i)%N+N)%N;if(d>N/2)d-=N;const a=Math.
   D.forEach((b,k)=>b.classList.toggle('on',k===i));const c=S[i];c.appendChild(snd);stills();meta.style.setProperty('--c',c.style.getPropertyValue('--c'));
   meta.style.opacity=0;setTimeout(()=>{nm.textContent=c.dataset.name;tg.textContent=c.dataset.tag;meta.style.opacity=1},180)}
 function go(k,user){i=(k+N)%N;lay();clearInterval(timer);timer=setInterval(()=>go(i+1),user?11000:6500)}
-S.forEach((s,k)=>s.addEventListener('click',()=>{if(k!==i)go(k,true)}));D.forEach((b,k)=>b.addEventListener('click',()=>go(k,true)));
-let x0=null,y0=null;const st=(x,y)=>{x0=x;y0=y},en=(x,y)=>{if(x0===null)return;const dx=x-x0,dy=y-y0;x0=null;if(Math.abs(dx)>35&&Math.abs(dx)>Math.abs(dy))go(i+(dx<0?1:-1),true)};
+let swT=0;S.forEach((s,k)=>s.addEventListener('click',e=>{if(Date.now()-swT<600){e.preventDefault();e.stopPropagation();return}if(k!==i)go(k,true)}));D.forEach((b,k)=>b.addEventListener('click',()=>go(k,true)));
+let x0=null,y0=null;const st=(x,y)=>{x0=x;y0=y},en=(x,y)=>{if(x0===null)return;const dx=x-x0,dy=y-y0;x0=null;if(Math.abs(dx)>12){swT=Date.now();window.__swT=swT}if(Math.abs(dx)>35&&Math.abs(dx)>Math.abs(dy))go(i+(dx<0?1:-1),true)};
+cf.addEventListener('touchmove',e=>{if(x0===null)return;const dx=e.touches[0].clientX-x0,dy=e.touches[0].clientY-y0;if(Math.abs(dx)>Math.abs(dy)&&Math.abs(dx)>8&&e.cancelable)e.preventDefault()},{passive:false});
 cf.addEventListener('touchstart',e=>st(e.touches[0].clientX,e.touches[0].clientY),{passive:true});
 cf.addEventListener('touchend',e=>en(e.changedTouches[0].clientX,e.changedTouches[0].clientY),{passive:true});
 cf.addEventListener('mousedown',e=>st(e.clientX,e.clientY));addEventListener('mouseup',e=>en(e.clientX,e.clientY));
