@@ -477,6 +477,14 @@ main{gap:12px!important}
 .sz button:not(.on){color:#e9ebf0!important;animation:szn 2.4s ease-in-out 1.5s 3}
 @keyframes szn{0%,100%{background:transparent}50%{background:rgba(217,179,106,.18)}}
 @media(max-width:820px){.szl{margin-top:18px;font-size:10px;letter-spacing:.16em}.sz button{padding:10px 13px!important;font-size:12px!important}}
+
+.ctb{display:flex;justify-content:center;gap:8px;margin:14px auto 0}
+.ctb button{display:inline-flex;align-items:center;gap:7px;padding:8px 15px;border:1px solid #23242b;border-radius:999px;background:#0b0b0e;font:600 11px Inter,sans-serif;letter-spacing:.16em;color:#8d909a;cursor:pointer;transition:all .3s}
+.ctb button i{width:7px;height:7px;border-radius:50%;background:var(--c)}
+.ctb button.on{color:#fff;border-color:var(--c);box-shadow:0 0 16px -4px var(--c)}
+.cf .cfs video{pointer-events:none}
+.cf .cfs::after{content:"";position:absolute;inset:0;z-index:2;background:transparent}
+.cf .cfs .bd{z-index:3}
 </style>
 </head>
 <body>
@@ -507,6 +515,7 @@ main{gap:12px!important}
   <p class="lede">Send your script. Get a finished, voiced video with a character in your style, ready for TikTok, Reels and YouTube.</p>
   <p class="szl">Every video comes in both sizes · tap to preview</p>
   <div class="sz" role="group" aria-label="Video size"><button class="on" data-o="v"><i class="iv"></i>Vertical 9:16</button><button data-o="h"><i class="ih"></i>Landscape 16:9</button></div>
+  <div class="ctb" role="tablist"><button class="on" style="--c:#ff4757"><i></i>VEX</button><button style="--c:#45f2c4"><i></i>PIP</button><button style="--c:#e08cff"><i></i>ECHO</button></div>
   <div class="cf" aria-roledescription="carousel">
     <div class="cfs" style="--c:#ff4757" data-name="VEX" data-tag="Bold · confident · fun"><video data-k="vex" src="studio/vex_v.mp4" poster="studio/vex_v.jpg" muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback x-webkit-airplay="deny" preload="auto"></video><span class="bd"><i></i>VEX</span></div>
     <div class="cfs" style="--c:#45f2c4" data-name="PIP" data-tag="Smart · techy · upbeat"><video data-k="pip" src="studio/pip_v.mp4" poster="studio/pip_v.jpg" muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback x-webkit-airplay="deny" preload="auto"></video><span class="bd"><i></i>PIP</span></div>
@@ -593,6 +602,7 @@ if(INAPP){document.documentElement.classList.add('inapp');
     im.play=()=>Promise.resolve();im.pause=()=>{};im.load=()=>{};im.paused=false;v.replaceWith(im)});
   const tip=document.createElement('p');tip.className='iab';tip.innerHTML='Viewing inside an app? Tap <b>⋯</b> and choose <b>Open in browser</b> for the smoothest experience.';
   const lede=document.querySelector('.sv .lede');if(lede)lede.after(tip);}
+const T=[...document.querySelectorAll('.ctb button')];T.forEach((b,k)=>b.addEventListener('click',()=>go(k,true)));
 const cf=document.querySelector('.cf'),S=[...cf.querySelectorAll('.cfs')],D=[...document.querySelectorAll('.dots button')],N=S.length;
 const nm=document.getElementById('cfn'),tg=document.getElementById('cft'),meta=document.querySelector('.cfm'),snd=cf.querySelector('.snd');
 let i=0,timer,muted=true,O='v';const mob=()=>innerWidth<=820;
@@ -606,7 +616,7 @@ document.querySelectorAll('.sz button').forEach(b=>b.addEventListener('click',()
   document.querySelectorAll('.sz button').forEach(x=>x.classList.toggle('on',x===b));cf.classList.toggle('h',O==='h');setSrc();lay()}));
 function lay(){S.forEach((s,k)=>{let d=((k-i)%N+N)%N;if(d>N/2)d-=N;const a=Math.abs(d),sp=mob()?78:66;
   s.style.transform=`translateX(-50%) translateX(${d*sp}%) rotateY(${-d*32}deg) scale(${1-a*.17})`;s.style.zIndex=10-a;
-  s.style.opacity=a>1.5?0:a?.6:1;s.style.filter=a?'brightness(.42) saturate(.8)':'none';s.classList.toggle('on',!a);
+  s.style.opacity=a>1.5?0:a?.6:1;s.style.filter=a?'brightness(.42) saturate(.8)':'none';s.classList.toggle('on',!a);if(T[k])T[k].classList.toggle('on',!a);
   const v=s.querySelector('video,.vimg');if(!a){v.muted=muted}else{v.muted=true}v.play().catch(()=>{})});
   D.forEach((b,k)=>b.classList.toggle('on',k===i));const c=S[i];c.appendChild(snd);stills();meta.style.setProperty('--c',c.style.getPropertyValue('--c'));
   meta.style.opacity=0;setTimeout(()=>{nm.textContent=c.dataset.name;tg.textContent=c.dataset.tag;meta.style.opacity=1},180)}
