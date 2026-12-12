@@ -485,6 +485,9 @@ main{gap:12px!important}
 .cf .cfs video{pointer-events:none}
 .cf .cfs::after{content:"";position:absolute;inset:0;z-index:2;background:transparent}
 .cf .cfs .bd{z-index:3}
+.abw{max-width:620px;margin:46px auto 0;padding:26px 24px;border:1px solid #1f2026;border-radius:20px;background:#0a0a0d;text-align:center}.abw .ab{margin:0;font:400 15px/1.65 Inter,sans-serif;color:#a4a8b2}.abw .ab+.ab{margin-top:12px}.abw .ab.tl{margin-top:18px;color:#fff;font-weight:600;font-size:16px}
+.sv{padding-top:72px!important}@media(max-width:820px){.sv{padding-top:58px!important}}.sv h2+.szl{margin-top:16px}
+.abw.abt{margin:14px auto 0;padding:0;border:0;background:none;max-width:640px}.abw.abt .ab{font-size:14px;line-height:1.6}.abw.abt .ab+.ab{margin-top:8px}.abw.abt .ab.tl{margin-top:12px;font-size:15px}.abw.abt+.szl{margin-top:24px}
 </style>
 </head>
 <body>
@@ -512,7 +515,12 @@ main{gap:12px!important}
 </div>
 <section class="sv" id="studio" aria-label="Runeology Studio">
   <h2>Custom animated videos</h2>
-  <p class="lede">Send your script. Get a finished, voiced video with a character in your style, ready for TikTok, Reels and YouTube.</p>
+  <div class="abw abt">
+  <p class="ab">I create high-quality custom animated videos for any topic or niche, including educational content, psychology, storytelling, entertainment, documentaries and more.</p>
+  <p class="ab">Every video can be tailored to your vision, with custom characters, backgrounds, colour schemes, animation styles, visual effects and transitions. Choose from pre-designed styles or request something completely unique.</p>
+  <p class="ab">Whether you have a specific idea or need a complete visual concept, I can bring it to life through professional animation.</p>
+  <p class="ab tl">Your ideas. Your style. Custom animations made for you.</p>
+  </div>
   <p class="szl">Every video comes in both sizes · tap to preview</p>
   <div class="sz" role="group" aria-label="Video size"><button class="on" data-o="v"><i class="iv"></i>Vertical 9:16</button><button data-o="h"><i class="ih"></i>Landscape 16:9</button></div>
   <div class="ctb" role="tablist"><button class="on" style="--c:#ff4757"><i></i>VEX</button><button style="--c:#45f2c4"><i></i>PIP</button><button style="--c:#e08cff"><i></i>ECHO</button></div>
@@ -596,25 +604,25 @@ requestAnimationFrame(loop)}
 </script>
 <script>
 {
-const INAPP=false;
+const INAPP=/TikTok|musical_ly|Bytedance|BytedanceWebview|Instagram|FBAN|FBAV|FB_IAB|Snapchat/i.test(navigator.userAgent);
 if(INAPP){document.documentElement.classList.add('inapp');
   document.querySelectorAll('.cf .cfs video').forEach(v=>{const im=document.createElement('img');im.className='vimg';im.alt='';im.dataset.k=v.dataset.k;im.src=`studio/${v.dataset.k}_v.webp`;
     im.play=()=>Promise.resolve();im.pause=()=>{};im.load=()=>{};im.paused=false;v.replaceWith(im)});
   const tip=document.createElement('p');tip.className='iab';tip.innerHTML='Viewing inside an app? Tap <b>⋯</b> and choose <b>Open in browser</b> for the smoothest experience.';
-  const lede=document.querySelector('.sv .lede');if(lede)lede.after(tip);}
+  const szl=document.querySelector('.sv .szl');if(szl)szl.before(tip);}
 const T=[...document.querySelectorAll('.ctb button')];T.forEach((b,k)=>b.addEventListener('click',()=>go(k,true)));
 const cf=document.querySelector('.cf'),S=[...cf.querySelectorAll('.cfs')],D=[...document.querySelectorAll('.dots button')],N=S.length;
 const nm=document.getElementById('cfn'),tg=document.getElementById('cft'),meta=document.querySelector('.cfm'),snd=cf.querySelector('.snd');
 let i=0,timer,muted=true,O='v';const mob=()=>innerWidth<=820;
 const sts=document.querySelector('.sts'),lb=document.querySelector('.lb');
-function setSrc(){S.forEach(s=>{const v=s.querySelector('video,.vimg'),k=v.dataset.k,u=`studio/${k}_${O}.${INAPP?'webp':'mp4'}`;if(v.getAttribute('src')===u)return;v.poster=`studio/${k}_${O}.jpg`;v.src=u;v.load()})}
+function setSrc(){S.forEach((s,n)=>{const v=s.querySelector('video,.vimg'),k=v.dataset.k,u=INAPP?`studio/${k}_${O}.${n===i?'webp':'jpg'}`:`studio/${k}_${O}.mp4`;if(v.getAttribute('src')===u)return;v.poster=`studio/${k}_${O}.jpg`;v.src=u;v.load()})}
 function stills(){const s=S[i],k=s.querySelector('video,.vimg').dataset.k;sts.style.setProperty('--c',s.style.getPropertyValue('--c'));
   sts.innerHTML=['v0','v1','h0','h1'].map(x=>`<button data-f="studio/${k}_${x}.jpg" aria-label="Open still"><img src="studio/${k}_${x}_t.jpg" alt="${s.dataset.name} still" loading="lazy"></button>`).join('');
   sts.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{if(Date.now()-(window.__swT||0)<600)return;lb.querySelector('img').src=b.dataset.f;lb.hidden=false}))}
 lb.addEventListener('click',()=>{lb.hidden=true});addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true});
 document.querySelectorAll('.sz button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.o===O)return;O=b.dataset.o;
   document.querySelectorAll('.sz button').forEach(x=>x.classList.toggle('on',x===b));cf.classList.toggle('h',O==='h');setSrc();lay()}));
-function lay(){S.forEach((s,k)=>{let d=((k-i)%N+N)%N;if(d>N/2)d-=N;const a=Math.abs(d),sp=mob()?78:66;
+function lay(){if(INAPP)setSrc();S.forEach((s,k)=>{let d=((k-i)%N+N)%N;if(d>N/2)d-=N;const a=Math.abs(d),sp=mob()?78:66;
   s.style.transform=`translateX(-50%) translateX(${d*sp}%) rotateY(${-d*32}deg) scale(${1-a*.17})`;s.style.zIndex=10-a;
   s.style.opacity=a>1.5?0:a?.6:1;s.style.filter=a?'brightness(.42) saturate(.8)':'none';s.classList.toggle('on',!a);if(T[k])T[k].classList.toggle('on',!a);
   const v=s.querySelector('video,.vimg');if(!a){v.muted=muted}else{v.muted=true}v.play().catch(()=>{})});
