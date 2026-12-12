@@ -467,6 +467,8 @@ main{gap:12px!important}
 @media(max-width:820px){.sl.tr.ct{top:10px!important;right:12px!important}}
 .cf .cfs video{pointer-events:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .cf{-webkit-user-select:none;user-select:none}
+.cfs img.vimg{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.iab{margin:12px auto 0;max-width:340px;padding:9px 14px;border:1px solid #2a2b31;border-radius:12px;font:400 12px/1.5 Inter,sans-serif;color:#9a9ea8;text-align:center}.iab b{color:#e9ebf0}
 </style>
 </head>
 <body>
@@ -576,12 +578,18 @@ requestAnimationFrame(loop)}
 </script>
 <script>
 {
+const INAPP=/TikTok|musical_ly|Bytedance|BytedanceWebview|Instagram|FBAN|FBAV|FB_IAB|Snapchat/i.test(navigator.userAgent);
+if(INAPP){document.documentElement.classList.add('inapp');
+  document.querySelectorAll('.cf .cfs video').forEach(v=>{const im=document.createElement('img');im.className='vimg';im.alt='';im.dataset.k=v.dataset.k;im.src=`studio/${v.dataset.k}_v.webp`;
+    im.play=()=>Promise.resolve();im.pause=()=>{};im.load=()=>{};im.paused=false;v.replaceWith(im)});
+  const tip=document.createElement('p');tip.className='iab';tip.innerHTML='Viewing inside an app? Tap <b>⋯</b> and choose <b>Open in browser</b> for the smoothest experience.';
+  const lede=document.querySelector('.sv .lede');if(lede)lede.after(tip);}
 const cf=document.querySelector('.cf'),S=[...cf.querySelectorAll('.cfs')],D=[...document.querySelectorAll('.dots button')],N=S.length;
 const nm=document.getElementById('cfn'),tg=document.getElementById('cft'),meta=document.querySelector('.cfm'),snd=cf.querySelector('.snd');
 let i=0,timer,muted=true,O='v';const mob=()=>innerWidth<=820;
 const sts=document.querySelector('.sts'),lb=document.querySelector('.lb');
-function setSrc(){S.forEach(s=>{const v=s.querySelector('video'),k=v.dataset.k,u=`studio/${k}_${O}.mp4`;if(v.getAttribute('src')===u)return;v.poster=`studio/${k}_${O}.jpg`;v.src=u;v.load()})}
-function stills(){const s=S[i],k=s.querySelector('video').dataset.k;sts.style.setProperty('--c',s.style.getPropertyValue('--c'));
+function setSrc(){S.forEach(s=>{const v=s.querySelector('video,.vimg'),k=v.dataset.k,u=`studio/${k}_${O}.${INAPP?'webp':'mp4'}`;if(v.getAttribute('src')===u)return;v.poster=`studio/${k}_${O}.jpg`;v.src=u;v.load()})}
+function stills(){const s=S[i],k=s.querySelector('video,.vimg').dataset.k;sts.style.setProperty('--c',s.style.getPropertyValue('--c'));
   sts.innerHTML=['v0','v1','h0','h1'].map(x=>`<button data-f="studio/${k}_${x}.jpg" aria-label="Open still"><img src="studio/${k}_${x}_t.jpg" alt="${s.dataset.name} still" loading="lazy"></button>`).join('');
   sts.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{if(Date.now()-(window.__swT||0)<600)return;lb.querySelector('img').src=b.dataset.f;lb.hidden=false}))}
 lb.addEventListener('click',()=>{lb.hidden=true});addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true});
@@ -590,7 +598,7 @@ document.querySelectorAll('.sz button').forEach(b=>b.addEventListener('click',()
 function lay(){S.forEach((s,k)=>{let d=((k-i)%N+N)%N;if(d>N/2)d-=N;const a=Math.abs(d),sp=mob()?78:66;
   s.style.transform=`translateX(-50%) translateX(${d*sp}%) rotateY(${-d*32}deg) scale(${1-a*.17})`;s.style.zIndex=10-a;
   s.style.opacity=a>1.5?0:a?.6:1;s.style.filter=a?'brightness(.42) saturate(.8)':'none';s.classList.toggle('on',!a);
-  const v=s.querySelector('video');if(!a){v.muted=muted}else{v.muted=true}v.play().catch(()=>{})});
+  const v=s.querySelector('video,.vimg');if(!a){v.muted=muted}else{v.muted=true}v.play().catch(()=>{})});
   D.forEach((b,k)=>b.classList.toggle('on',k===i));const c=S[i];c.appendChild(snd);stills();meta.style.setProperty('--c',c.style.getPropertyValue('--c'));
   meta.style.opacity=0;setTimeout(()=>{nm.textContent=c.dataset.name;tg.textContent=c.dataset.tag;meta.style.opacity=1},180)}
 function go(k,user){i=(k+N)%N;lay();clearInterval(timer);timer=setInterval(()=>go(i+1),user?11000:6500)}
@@ -601,11 +609,11 @@ cf.addEventListener('touchstart',e=>st(e.touches[0].clientX,e.touches[0].clientY
 cf.addEventListener('touchend',e=>en(e.changedTouches[0].clientX,e.changedTouches[0].clientY),{passive:true});
 cf.addEventListener('mousedown',e=>st(e.clientX,e.clientY));addEventListener('mouseup',e=>en(e.clientX,e.clientY));
 document.querySelectorAll('.arr').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();go(i+(+b.dataset.d),true)}));
-snd.addEventListener('click',e=>{e.stopPropagation();muted=!muted;snd.style.borderColor=muted?'':'var(--c,#e8262f)';S[i].querySelector('video').muted=muted});
-new IntersectionObserver(es=>es.forEach(e=>{S.forEach(s=>{const v=s.querySelector('video');e.isIntersecting?v.play().catch(()=>{}):v.pause()})}),{threshold:.2}).observe(cf);
+snd.addEventListener('click',e=>{e.stopPropagation();muted=!muted;snd.style.borderColor=muted?'':'var(--c,#e8262f)';S[i].querySelector('video,.vimg').muted=muted});
+new IntersectionObserver(es=>es.forEach(e=>{S.forEach(s=>{const v=s.querySelector('video,.vimg');e.isIntersecting?v.play().catch(()=>{}):v.pause()})}),{threshold:.2}).observe(cf);
 addEventListener('resize',lay);setSrc();go(0);
-const kick=()=>S.forEach(s=>{const v=s.querySelector('video');if(v.paused)v.play().catch(()=>{})});
-S.forEach(s=>s.querySelector('video').addEventListener('canplay',kick,{once:true}));
+const kick=()=>S.forEach(s=>{const v=s.querySelector('video,.vimg');if(v.paused)v.play().catch(()=>{})});
+S.forEach(s=>s.querySelector('video,.vimg').addEventListener('canplay',kick,{once:true}));
 ['touchstart','pointerdown','scroll','keydown'].forEach(ev=>addEventListener(ev,kick,{once:true,passive:true}));
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)kick()});
 const t=document.getElementById('toast');let h;
