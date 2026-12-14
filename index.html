@@ -579,6 +579,13 @@ main{gap:12px!important}
 .pv:fullscreen{width:100vw!important;max-width:none!important;height:100vh;border-radius:0;border:0;background:#000;display:flex;align-items:center}
 .pv:fullscreen video{width:100%;height:100%;object-fit:contain}
 .pv:-webkit-full-screen{width:100vw!important;max-width:none!important;height:100vh;border-radius:0;border:0;background:#000}
+.cpan{position:absolute;inset:0;z-index:6;display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center;background:radial-gradient(circle at 50% 40%,rgba(217,179,106,.16),transparent 65%),#0b0b0e}
+.pb.cust .cpan{display:flex}.pb.cust video,.pb.cust .psnd,.pb.cust .pfs,.pb.cust .pplay{visibility:hidden!important}
+.cpan img{width:38%;max-width:150px;height:auto}
+.cpan b{font:600 clamp(17px,2.4vw,21px) Poppins,sans-serif;color:#fff;margin-top:4px}
+.cpan p{margin:0;max-width:300px;font:400 13.5px/1.5 Inter,sans-serif;color:#a9acb6}
+.cpan .cpq{margin-top:10px;padding:12px 22px;border-radius:11px;background:#D9B36A;color:#0b0b0e;font:700 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+.pb.h .cpan img{width:22%}
 </style>
 </head>
 <body>
@@ -615,9 +622,9 @@ main{gap:12px!important}
   <p class="szl">Both sizes included</p>
   <div class="sz" role="group" aria-label="Video size"><button class="on" data-o="v"><i class="iv"></i>Vertical 9:16</button><button data-o="h"><i class="ih"></i>Landscape 16:9</button></div>
 <div class="pb" style="--c:#ff4757">
-    <div class="pv"><video id="pvid" src="studio/vex_v.mp4" poster="studio/vex_v.jpg" muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto"></video><button class="pplay" type="button" aria-label="Play video"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><span class="bd"><i></i><em id="pbn">Showreel</em></span><button class="pfs" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button><button class="psnd" type="button" aria-label="Turn sound on"><svg viewBox="0 0 24 24"><path class="spk" d="M4 9h4l5-4v14l-5-4H4z"/><path class="off" d="M16 9l5 6M21 9l-5 6"/><path class="on" d="M16.5 8.5a5 5 0 010 7M19 6a8.5 8.5 0 010 12"/></svg><span>Tap for sound</span></button></div>
+    <div class="pv"><div class="cpan"><img src="studio/chars/custom.png" alt=""><b>Your character, designed for you</b><p>Send your idea or a reference, and we'll create a character that's yours alone.</p><a href="mailto:contact@runeology.net?subject=Custom%20character%20quote" class="cpq">Get a quote</a></div><video id="pvid" src="studio/vex_v.mp4" poster="studio/vex_v.jpg" muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto"></video><button class="pplay" type="button" aria-label="Play video"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><span class="bd"><i></i><em id="pbn">Showreel</em></span><button class="pfs" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button><button class="psnd" type="button" aria-label="Turn sound on"><svg viewBox="0 0 24 24"><path class="spk" d="M4 9h4l5-4v14l-5-4H4z"/><path class="off" d="M16 9l5 6M21 9l-5 6"/><path class="on" d="M16.5 8.5a5 5 0 010 7M19 6a8.5 8.5 0 010 12"/></svg><span>Tap for sound</span></button></div>
     <div class="cfm"><b id="cfn">BLAZE</b><small id="cft">Bold · confident · fun</small></div>
-    <div class="tiles"><button class="tile on" data-k="vex" data-n="BLAZE" data-t="Bold · confident · fun" style="--c:#ff4757"><img src="studio/vex_v.jpg" alt="BLAZE"><span><i></i>BLAZE</span></button><button class="tile" data-k="pip" data-n="BYTE" data-t="Smart · techy · upbeat" style="--c:#45f2c4"><img src="studio/pip_v.jpg" alt="BYTE"><span><i></i>BYTE</span></button><button class="tile" data-k="sprout" data-img="studio/sprout_t.jpg" data-n="Sprout" data-t="Calm · hopeful · motivating" style="--c:#4ADE80"><img src="studio/sprout_t.jpg" alt="Sprout"><span><i></i>Sprout</span></button><button class="tile" data-k="edu" data-img="studio/edu_t.jpg" data-n="PIP" data-t="Curious · clever · educational" style="--c:#F5C342"><img src="studio/edu_t.jpg" alt="PIP"><span><i></i>PIP</span></button><button class="tile" data-k="custom" data-n="Custom" data-t="Your own character" style="--c:#D9B36A"><img src="studio/chars/custom.png" alt="Custom"><span><i></i>Custom</span></button></div>
+    <div class="tiles"><button class="tile on" data-k="vex" data-n="BLAZE" data-t="Bold · confident · fun" style="--c:#ff4757"><img src="studio/vex_v.jpg" alt="BLAZE"><span><i></i>BLAZE</span></button><button class="tile" data-k="pip" data-n="BYTE" data-t="Smart · techy · upbeat" style="--c:#45f2c4"><img src="studio/pip_v.jpg" alt="BYTE"><span><i></i>BYTE</span></button><button class="tile" data-k="custom" data-n="Custom" data-t="Your own character" style="--c:#D9B36A"><img src="studio/chars/custom.png" alt="Custom"><span><i></i>Custom</span></button></div>
   </div>
   <div class="sts"></div>
   </div>
@@ -711,12 +718,12 @@ let K='vex',O='v',vid=document.getElementById('pvid');
 if(INAPP){document.documentElement.classList.add('inapp');const im=document.createElement('img');im.className='pimg';im.alt='';vid.replaceWith(im);vid=null;}
 function shine(el,txt){el.innerHTML=[...txt].map((ch,i)=>ch===' '?' ':`<span class="sh" style="--i:${i}">${ch}</span>`).join('');el.setAttribute('aria-label',txt)}
 {const z=document.querySelector('.szl');if(z)shine(z,z.textContent)}
-function show(){const t=TL.find(x=>x.dataset.k===K);pb.style.setProperty('--c',t.style.getPropertyValue('--c'));pb.classList.toggle('h',O==='h');
+function show(){const t=TL.find(x=>x.dataset.k===K);const cu=K==='custom';pb.classList.toggle('cust',cu);if(cu){if(vid){vid.pause();vid.muted=true}}pb.style.setProperty('--c',t.style.getPropertyValue('--c'));pb.classList.toggle('h',O==='h');
   TL.forEach(x=>{x.classList.toggle('on',x===t);x.querySelector('img').src=x.dataset.img||(x.dataset.k==='custom'?'studio/chars/custom.png':`studio/${x.dataset.k}_${O}.jpg`)});
-  shine(nm,t.dataset.n);tg.textContent=t.dataset.t;pbn.textContent=t.dataset.n;if(K==='custom')tg.innerHTML='Your own character · <a href="mailto:contact@runeology.net?subject=Custom%20character%20quote" style="color:var(--c);text-decoration:underline">get a quote</a>';
+  shine(nm,t.dataset.n);tg.textContent=t.dataset.t;pbn.textContent=t.dataset.n;
   const src=K==='custom'&&O==='h'?'studio/showreel_h.mp4':`studio/${K}_${O}.mp4`,po=`studio/${K}_${O}.jpg`;
   if(INAPP){const old=pv.querySelector('video');if(old){const im=document.createElement('img');im.className='pimg';im.alt='';old.replaceWith(im)}pv.querySelector('.pimg').src=po;pp.style.display=''}
-  else if(vid.getAttribute('src')!==src){vid.poster=po;vid.src=src;vid.load();vid.muted=!(typeof snd!=='undefined'&&snd);vid.play().catch(()=>{})}
+  else if(!cu&&vid.getAttribute('src')!==src){vid.poster=po;vid.src=src;vid.load();vid.muted=!(typeof snd!=='undefined'&&snd);vid.play().catch(()=>{})}
   stills()}
 function stills(){return;const t=TL.find(x=>x.dataset.k===K);sts.style.setProperty('--c',t.style.getPropertyValue('--c'));
   sts.innerHTML=['v0','v1','h0','h1'].map(x=>`<button data-f="studio/${K}_${x}.jpg" aria-label="Open still"><img src="studio/${K}_${x}_t.jpg" alt="${t.dataset.n} still" loading="lazy"></button>`).join('');
@@ -731,10 +738,10 @@ if(INAPP){const tip=document.createElement('p');tip.className='iab';tip.innerHTM
 const ps=pb.querySelector('.psnd');let snd=false;
 ps.addEventListener('click',e=>{e.stopPropagation();if(!vid)return;snd=!snd;vid.muted=!snd;ps.classList.toggle('u',snd);ps.setAttribute('aria-label',snd?'Turn sound off':'Turn sound on');if(snd){vid.currentTime=0;vid.play().catch(()=>{})}});
 show();
-if(vid){const kick=()=>{if(vid.paused)vid.play().catch(()=>{})};vid.addEventListener('canplay',kick,{once:true});
+if(vid){const kick=()=>{if(vid.paused&&!pb.classList.contains('cust'))vid.play().catch(()=>{})};vid.addEventListener('canplay',kick,{once:true});
   ['touchstart','pointerdown','scroll','keydown'].forEach(ev=>addEventListener(ev,kick,{once:true,passive:true}));
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)kick()});
-  new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?vid.play().catch(()=>{}):vid.pause()),{threshold:.2}).observe(pv);}
+  new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&!pb.classList.contains('cust')?vid.play().catch(()=>{}):vid.pause()),{threshold:.2}).observe(pv);}
 const t=document.getElementById('toast');let h;
 document.querySelectorAll('.ord').forEach(a=>a.addEventListener('click',e=>{if(a.getAttribute('href')!=='#')return;e.preventDefault();t.innerHTML='Orders open very soon';t.classList.add('on');clearTimeout(h);h=setTimeout(()=>t.classList.remove('on'),2800)}));
 }
