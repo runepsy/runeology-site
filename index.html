@@ -526,6 +526,37 @@ main{gap:12px!important}
 .stage .wm{font-size:11px!important;letter-spacing:.36em!important;color:#767a84!important;margin-left:0!important}.stage .wm span{animation-name:ltp!important}
 .stage .mark{width:38px!important;height:38px!important;flex:0 0 38px}.stage .mark{position:relative;top:2px}.stage .mark svg{display:block;width:38px!important;height:38px!important}.stage main{transform:translate(-2px,0)}@media(max-width:820px){.stage main{transform:translate(-2px,2px)}}
 .pv .bd{display:none!important}.tln{max-width:620px!important}@media(max-width:820px){.sv{padding-top:72px!important}.psnd{padding:6px 10px;font-size:10px;gap:5px;right:10px;bottom:10px}.psnd svg{width:14px;height:14px}}
+
+.hero2{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,80px);align-items:center;max-width:1120px;margin:0 auto 70px;padding:0 8px;text-align:left}
+.hero2 .h2l h2{font-size:clamp(36px,4.8vw,60px)!important;line-height:1.04!important;text-align:left!important;margin:12px 0 18px!important;letter-spacing:-.01em}
+.hero2 .h2l .tln{text-align:left!important;font-size:18px!important;line-height:1.55;max-width:470px;margin:0!important;color:#a9acb6}
+.eyb{margin:0;font:600 12px Inter,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#d9b36a}
+.cta2{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.cta2 a{padding:15px 26px;border-radius:12px;font:600 12.5px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:transform .2s,background .2s,border-color .2s}
+.cta2 .b1{background:#e8262f;color:#fff;box-shadow:0 8px 30px rgba(232,38,47,.25)}.cta2 .b1:hover{transform:translateY(-2px)}
+.cta2 .b2{border:1px solid #34353d;color:#e9eaee}.cta2 .b2:hover{border-color:#d9b36a}
+.facts{display:flex;gap:34px;list-style:none;margin:38px 0 0;padding:24px 0 0;border-top:1px solid #1d1e24}
+.facts li{display:flex;flex-direction:column;gap:4px}.facts b{font:600 21px Poppins,sans-serif;color:#fff}.facts span{font:400 13px Inter,sans-serif;color:#80838d}
+.h2r{display:flex;flex-direction:column;align-items:center;gap:14px}
+.h2r .szl{display:none!important}
+.h2r .pb{margin:0 auto!important}
+.sts{display:none!important}
+.sh{display:flex;align-items:center;justify-content:center;gap:14px;margin:90px 0 30px;font:600 clamp(26px,3vw,34px) Poppins,sans-serif;color:#fff;text-align:center}
+.sh span{font:600 12px Inter,sans-serif;letter-spacing:.2em;color:#e8262f;border:1px solid #3a1418;border-radius:20px;padding:6px 10px}
+#plans{scroll-margin-top:90px}
+@media(max-width:820px){
+ .hero2{grid-template-columns:1fr;gap:36px;text-align:center;margin-bottom:40px}
+ .hero2 .h2l h2,.hero2 .h2l .tln{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
+ .hero2 .h2l h2{font-size:36px!important}
+ .cta2{justify-content:center}.cta2 a{flex:1;text-align:center;padding:15px 12px}
+ .facts{justify-content:space-between;gap:10px;text-align:center}.facts li{flex:1;align-items:center}.facts b{font-size:17px}.facts span{font-size:11.5px}
+ .sh{margin:64px 0 22px}
+ .plans{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px!important;padding:16px 20px 12px!important;margin:0 -20px!important;scrollbar-width:none;grid-template-columns:none!important}
+ .plans::-webkit-scrollbar{display:none}
+ .plans .pl{flex:0 0 80%;scroll-snap-align:center}
+}
+.hero2 .h2l .tln.gold{color:#d9b36a!important;font:600 clamp(26px,3vw,38px)/1.25 Poppins,sans-serif!important;letter-spacing:-.005em;max-width:520px}
+@media(max-width:820px){.hero2 .h2l .tln.gold{font-size:25px!important;margin-top:8px!important}}
 </style>
 </head>
 <body>
@@ -552,8 +583,13 @@ main{gap:12px!important}
 </main>
 </div>
 <section class="sv" id="studio" aria-label="Runeology Studio">
-  <h2>Custom animated videos</h2>
-  <p class="tln">Any topic, any character, any style. Send your script, get a finished voiced video.</p>
+ <div class="hero2">
+  <div class="h2l">
+   <p class="tln gold">Custom videos made for you, or the full workflow to create your own.</p>
+   <div class="cta2"><a href="#plans" class="b1">See prices</a><a href="mailto:contact@runeology.net?subject=Quote%20request&body=Hi%2C%20I%27m%20interested%20in%3A%0A%0A%5B%20%5D%20Custom%20videos%20made%20for%20me%0A%5B%20%5D%20The%20full%20workflow%20to%20create%20my%20own%0A%0AMy%20channel%20%2F%20topic%3A%0A" class="b2">Get a quote</a></div>
+   <ul class="facts"><li><b>3–5 days</b><span>delivery</span></li><li><b>2 sizes</b><span>vertical + landscape</span></li><li><b>1 revision</b><span>included</span></li></ul>
+  </div>
+  <div class="h2r">
   <p class="szl">Both sizes included</p>
   <div class="sz" role="group" aria-label="Video size"><button class="on" data-o="v"><i class="iv"></i>Vertical 9:16</button><button data-o="h"><i class="ih"></i>Landscape 16:9</button></div>
 <div class="pb" style="--c:#ff4757">
@@ -562,18 +598,16 @@ main{gap:12px!important}
     <div class="tiles"><button class="tile on" data-k="vex" data-n="BLAZE" data-t="Bold · confident · fun" style="--c:#ff4757"><img src="studio/vex_v.jpg" alt="BLAZE"><span><i></i>BLAZE</span></button><button class="tile" data-k="pip" data-n="BYTE" data-t="Smart · techy · upbeat" style="--c:#45f2c4"><img src="studio/pip_v.jpg" alt="BYTE"><span><i></i>BYTE</span></button><button class="tile" data-k="echo" data-n="LUNA" data-t="Dreamy · calm · cosmic" style="--c:#e08cff"><img src="studio/echo_v.jpg" alt="LUNA"><span><i></i>LUNA</span></button></div>
   </div>
   <div class="sts"></div>
-  <div class="abw">
-  <p class="ab">I create high-quality custom animated videos for any topic or niche, including educational content, psychology, storytelling, entertainment, documentaries and more.</p>
-  <p class="ab">Every video can be tailored to your vision, with custom characters, backgrounds, colour schemes, animation styles, visual effects and transitions. Choose from pre-designed styles or request something completely unique.</p>
-  <p class="ab">Whether you have a specific idea or need a complete visual concept, I can bring it to life through professional animation.</p>
-  <p class="ab tl">Your ideas. Your style. Custom animations made for you.</p>
   </div>
+ </div>
+  <h3 class="sh"><span>01</span>How it works</h3>
   <ol class="steps">
     <li><strong>Choose a pack</strong>Starter, Growth, Pro or a single video</li>
     <li><strong>Pay</strong>securely with Stripe</li>
     <li><strong>Fill in the form</strong>character, colours, size, voice and your script</li>
     <li><strong>Receive</strong>your videos by email in 3–5 days</li>
   </ol>
+  <h3 class="sh" id="plans"><span>02</span>Pricing</h3>
   <p class="slots"><i></i><span>Accepting new orders</span></p>
   <div class="plans">
     <div class="pl"><h3>Single</h3><p class="pr">£59 <span>1 video · try it out</span></p><ul><li>Up to 90 seconds</li><li>Vertical + landscape</li><li>Voice + sound effects</li><li>Custom colours free</li></ul><a href="https://buy.stripe.com/28E8wH6cd6Vn3qn8aegIo07" class="ord" data-p="single">Order</a></div>
@@ -587,6 +621,7 @@ main{gap:12px!important}
     <p>Your own character, theme and movement, plus the full workflow to create videos on your own. Set up and guided one to one.</p></div>
     <a href="mailto:contact@runeology.net?subject=Full%20workflow&body=Hi%2C%20I%27m%20interested%20in%20the%20full%20animation%20workflow.">Get a quote</a>
   </div>
+  <h3 class="sh"><span>03</span>Questions</h3>
   <div class="faq">
     <details><summary>How long does it take?</summary><p>Most videos are delivered within 3–5 days of receiving your script.</p></details>
     <details><summary>Do I need my own voiceover?</summary><p>No. Pick one of our voices, any ElevenLabs voice, or upload your own recording when you order.</p></details>
@@ -687,5 +722,5 @@ document.querySelectorAll('.vc').forEach(b=>b.addEventListener('click',()=>{if(c
 }
 </script>
 <script data-goatcounter="https://runeology.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-</body>
+<script>addEventListener('load',()=>{if(innerWidth<=820){const p=document.querySelector('.plans'),g=p&&p.querySelector('.pop');if(g)p.scrollLeft=g.offsetLeft-(p.clientWidth-g.clientWidth)/2}})</script></body>
 </html>
