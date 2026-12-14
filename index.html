@@ -755,5 +755,8 @@ document.querySelectorAll('.vc').forEach(b=>b.addEventListener('click',()=>{if(c
  if(pv.requestFullscreen){pv.requestFullscreen().catch(()=>{if(v&&v.webkitEnterFullscreen)v.webkitEnterFullscreen()})}
  else if(pv.webkitRequestFullscreen){pv.webkitRequestFullscreen()}
  else if(v&&v.webkitEnterFullscreen){v.webkitEnterFullscreen()}
- if(v&&v.paused)v.play().catch(()=>{})});}</script></body>
+ if(v&&v.paused)v.play().catch(()=>{})});}</script><script>{const T={kit:9.0,pip:20.0,sprout:29.0,hoot:5.7};const cft=document.getElementById('cft');
+document.querySelectorAll('.tile').forEach(t=>t.addEventListener('click',()=>{const v=document.getElementById('pvid'),k=t.dataset.k;
+ if(k==='custom'){cft.innerHTML='Your own character · <a href="mailto:contact@runeology.net?subject=Custom%20character%20quote" style="color:var(--c);text-decoration:underline">get a quote</a>';return}
+ cft.textContent=t.dataset.t;if(v&&T[k]!=null){try{v.currentTime=T[k]}catch(e){}v.play().catch(()=>{})}}));}</script></body>
 </html>
