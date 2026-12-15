@@ -558,11 +558,11 @@ main{gap:12px!important}
 .hero2 .h2l .tln.gold{color:#d9b36a!important;font:600 clamp(26px,3vw,38px)/1.25 Poppins,sans-serif!important;letter-spacing:-.005em;max-width:520px}
 @media(max-width:820px){.hero2 .h2l .tln.gold{font-size:25px!important;margin-top:8px!important}}
 .stage .mark{width:28px!important;height:38px!important;flex:0 0 28px!important;display:flex!important;align-items:center}
-.stage .mark svg{width:28px!important;height:28px!important}
-.stage .mark *{animation:none!important;transition:none!important}
-.stage .mark .orbs,.stage .mark .sweep,.stage .mark .halo{display:none!important}
-.stage .mark .draw ellipse,.stage .mark ellipse{stroke-dasharray:none!important;stroke-dashoffset:0!important;opacity:1!important}
-.stage .mark .stars{opacity:1!important}
+.stage .mark svg{width:34px!important;height:34px!important}
+
+
+
+
 .hero2 .h2l .tln.gold{font:500 30px/1.32 Inter,sans-serif!important;letter-spacing:-.01em!important;max-width:470px}@media(max-width:820px){.hero2 .h2l .tln.gold{font-size:22px!important}}
 .stage .wm{opacity:1!important;animation:none!important}
 .slots{position:relative;z-index:3;margin-bottom:26px!important}
@@ -591,8 +591,46 @@ main{gap:12px!important}
 .pb.h .cchips{max-width:460px}
 .pb.h .cpan{gap:8px;padding:14px 20px}.pb.h .cpan img{display:none}.pb.h .cpan .cpq{margin-top:6px;padding:10px 20px}
 .pb.h.cust .pv{aspect-ratio:auto!important;height:auto!important}.pb.h.cust .cpan{position:relative;inset:auto;padding:22px 18px}.pb.h.cust video{position:absolute!important;inset:0}
+
+html{scroll-behavior:smooth}
+#book,#videos,#plans,#faq{scroll-margin-top:96px}
+.menu{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:40;display:flex;gap:4px;padding:5px;border:1px solid #24252c;border-radius:999px;background:rgba(8,8,10,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.menu a{padding:9px 16px;border-radius:999px;font:500 12.5px Inter,sans-serif;letter-spacing:.08em;color:#c9ccd4;text-decoration:none;transition:background .2s,color .2s}
+.menu a:hover{background:#17181d;color:#fff}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:1000px;margin:26px auto 30px}
+.door{display:flex;gap:20px;align-items:center;padding:20px;border:1px solid #22232a;border-radius:18px;background:rgba(255,255,255,.015);text-align:left}
+.door .dimg{flex:none;border-radius:6px;box-shadow:0 14px 34px -14px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.06);object-fit:cover}
+.dimg.cov{width:96px;height:153px}.dimg.vid{width:150px;height:153px;object-position:center}
+.dl{margin:0 0 6px;font:600 10.5px Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#D9B36A}.dl.red{color:#C4323A}
+.door h3{margin:0 0 6px!important;font:600 21px/1.2 Poppins,sans-serif;color:#fff;text-align:left!important}
+.door h3.ser{font:700 24px/1.1 'Libre Baskerville',Georgia,serif!important;color:#ECE5D8!important}
+.dd{margin:0 0 14px;font:400 14px/1.5 Inter,sans-serif;color:#a9acb6}
+.db{display:flex;align-items:center;gap:14px}.dp{font:600 17px Poppins,sans-serif;color:#fff;white-space:nowrap}
+.dbtn{padding:11px 18px;border-radius:10px;font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.dbtn.red{background:#e8262f;color:#fff}
+#videos{display:block;height:1px;margin-top:40px}
+@media(max-width:820px){
+ .menu{top:62px;left:12px;right:12px;transform:none;justify-content:space-between}
+ .menu a{flex:1;text-align:center;padding:9px 6px;font-size:12px;letter-spacing:.04em}
+ .sv{padding-top:118px!important}
+ .doors{grid-template-columns:1fr;gap:12px;margin:8px auto 10px}
+ .door{padding:14px;gap:14px}
+ .dimg.cov{width:73px;height:117px}.dimg.vid{width:110px;height:117px}
+ .door h3{font-size:18px}.door h3.ser{font-size:20px!important}.dd{font-size:13px;margin-bottom:10px}
+ .dbtn{padding:9px 12px;font-size:10.5px}.dp{font-size:15px}
+ #videos{margin-top:56px}
+}
+.door h3{margin-bottom:16px!important}
+.db.two{flex-wrap:wrap;gap:10px}
+.dbtn.ghost{border:1px solid rgba(236,229,216,.35);color:#ECE5D8}
+@media(max-width:820px){.door h3{margin-bottom:12px!important}.db.two{gap:8px}}
+.stage .mark{visibility:hidden!important;width:0!important;flex:0 0 0!important;margin-right:-12px!important;overflow:hidden}
+@keyframes wmshine{0%{background-position:120% 0}100%{background-position:-120% 0}}
+.stage .wm{opacity:1!important;background-image:linear-gradient(105deg,#8f939c 0%,#8f939c 38%,#ffffff 48%,#f3dca0 52%,#8f939c 62%,#8f939c 100%)!important;background-size:260% 100%!important;background-position:120% 0;-webkit-background-clip:text!important;background-clip:text!important;animation:wmshine 3.2s linear infinite!important}
+.stage .wm,.stage .wm *{color:transparent!important;-webkit-text-fill-color:transparent!important;text-shadow:none!important}
+.stage .wm span{animation:none!important;background:none!important}
 </style>
-</head>
+<style>.dimg.vid.cst{object-fit:contain!important;background:radial-gradient(circle at 50% 45%,#1a1610,#0b0b0b 70%)!important;padding:8px}</style><style>.bdesc{margin:-4px 0 14px!important;font:400 14px/1.45 Inter,sans-serif!important;color:#b9b2a6!important;max-width:46ch}@media(max-width:700px){.bdesc{font-size:13px!important;margin:-2px 0 10px!important}}</style><style>.bavail{margin:10px 0 0!important;font:500 12px/1.3 Inter,sans-serif!important;color:#8a847a!important;letter-spacing:.02em}</style><style>.stage main{align-items:center!important;gap:11px!important}.stage .mark{visibility:visible!important;width:34px!important;height:34px!important;flex:none!important;margin:0!important;top:0!important;overflow:visible}.stage .mark svg{width:34px!important;height:34px!important}</style></head>
 <body>
 <canvas id="em" aria-hidden="true"></canvas>
 
@@ -600,6 +638,7 @@ main{gap:12px!important}
     <a href="https://t.me/runepsy" class="tg" aria-label="Telegram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.6 4.2 2.9 11.4c-1.3.5-1.3 1.2-.2 1.6l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.3-1.6Zm-3 3.4-8.4 7.6-.3 3.4-1.5-4.7 9.7-6.1c.4-.3.8 0 .5-.2Z"/></svg></a>
     <a href="mailto:contact@runeology.net?subject=Hello%20Runeology" class="emi" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.4V17h16V7.4l-8 5.3-8-5.3ZM5.6 7 12 11.2 18.4 7H5.6Z"/></svg></a>
   </nav>
+<nav class="menu" aria-label="Sections"><a href="#book">Book</a><a href="#videos">Videos</a><a href="#plans">Pricing</a><a href="#faq">FAQ</a></nav>
 <div class="stage">
 
 <main>
@@ -611,12 +650,23 @@ main{gap:12px!important}
       <g class="rb"><g class="draw d2"><ellipse pathLength="1" cx="50" cy="50" rx="45" ry="22" transform="rotate(-45 50 50)" fill="none" stroke="#d4d7df" stroke-width="4.5"/></g></g>
       <g class="stars" fill="#e8262f"><path d="M39 28Q41.2 36.8 50 39Q41.2 41.2 39 50Q36.8 41.2 28 39Q36.8 36.8 39 28Z"/><path d="M39 50Q41.2 58.8 50 61Q41.2 63.2 39 72Q36.8 63.2 28 61Q36.8 58.8 39 50Z"/><path d="M61 28Q63.2 36.8 72 39Q63.2 41.2 61 50Q58.8 41.2 50 39Q58.8 36.8 61 28Z"/><path d="M61 50Q63.2 58.8 72 61Q63.2 63.2 61 72Q58.8 63.2 50 61Q58.8 58.8 61 50Z"/></g>
     <g class="sweep"><ellipse cx="50" cy="50" rx="45" ry="22" transform="rotate(45 50 50)" fill="none" stroke="url(#sw)" stroke-width="4.6"/><ellipse cx="50" cy="50" rx="45" ry="22" transform="rotate(-45 50 50)" fill="none" stroke="url(#sw)" stroke-width="4.6"/><g fill="url(#sw)" opacity=".55"><path d="M39 28Q41.2 36.8 50 39Q41.2 41.2 39 50Q36.8 41.2 28 39Q36.8 36.8 39 28Z"/><path d="M39 50Q41.2 58.8 50 61Q41.2 63.2 39 72Q36.8 63.2 28 61Q36.8 58.8 39 50Z"/><path d="M61 28Q63.2 36.8 72 39Q63.2 41.2 61 50Q58.8 41.2 50 39Q58.8 36.8 61 28Z"/><path d="M61 50Q63.2 58.8 72 61Q63.2 63.2 61 72Q58.8 63.2 50 61Q58.8 58.8 61 50Z"/></g></g>
-    <defs><filter id="og" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#og)" class="orbs"><g transform="rotate(45 50 50)" class="orb"><circle r="2.3" fill="#ff2a36" opacity="1"><animateMotion dur="4.2s" begin="2.400s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle><circle r="1.9" fill="#ff2a36" opacity="0.55"><animateMotion dur="4.2s" begin="2.445s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle><circle r="1.5" fill="#ff2a36" opacity="0.32"><animateMotion dur="4.2s" begin="2.490s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle><circle r="0.85" fill="#fff" opacity="0.18"><animateMotion dur="4.2s" begin="2.535s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle><circle r="0.6" fill="#fff" opacity="0.1"><animateMotion dur="4.2s" begin="2.580s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle></g><g transform="rotate(-45 50 50)" class="orb"><circle r="2.3" fill="#ff2a36" opacity="1"><animateMotion dur="5.3s" begin="3.100s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle><circle r="1.9" fill="#ff2a36" opacity="0.55"><animateMotion dur="5.3s" begin="3.145s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle><circle r="1.5" fill="#ff2a36" opacity="0.32"><animateMotion dur="5.3s" begin="3.190s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle><circle r="0.85" fill="#fff" opacity="0.18"><animateMotion dur="5.3s" begin="3.235s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle><circle r="0.6" fill="#fff" opacity="0.1"><animateMotion dur="5.3s" begin="3.280s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle></g></g></svg>
+    <defs><filter id="og" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#og)" class="orbs"><g transform="rotate(45 50 50)" class="orb"><circle r="3.6" fill="#ff2a36" opacity="1"><animateMotion dur="4.2s" begin="2.400s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle><circle r="2.9" fill="#ff2a36" opacity="0.55"><animateMotion dur="4.2s" begin="2.445s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle><circle r="2.3" fill="#ff2a36" opacity="0.32"><animateMotion dur="4.2s" begin="2.490s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle><circle r="1.4" fill="#fff" opacity="0.18"><animateMotion dur="4.2s" begin="2.535s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle><circle r="1" fill="#fff" opacity="0.1"><animateMotion dur="4.2s" begin="2.580s" repeatCount="indefinite" path="M5 50 a45 22 0 1 0 90 0 a45 22 0 1 0 -90 0"/></circle></g><g transform="rotate(-45 50 50)" class="orb"><circle r="3.6" fill="#ff2a36" opacity="1"><animateMotion dur="5.3s" begin="3.100s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle><circle r="2.9" fill="#ff2a36" opacity="0.55"><animateMotion dur="5.3s" begin="3.145s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle><circle r="2.3" fill="#ff2a36" opacity="0.32"><animateMotion dur="5.3s" begin="3.190s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle><circle r="1.4" fill="#fff" opacity="0.18"><animateMotion dur="5.3s" begin="3.235s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle><circle r="1" fill="#fff" opacity="0.1"><animateMotion dur="5.3s" begin="3.280s" repeatCount="indefinite" path="M5 50 a45 22 0 1 1 90 0 a45 22 0 1 1 -90 0"/></circle></g></g></svg>
   </div>
   <p class="wm" aria-label="Runeology"><span style="--i:0">R</span><span style="--i:1">U</span><span style="--i:2">N</span><span style="--i:3">E</span><span style="--i:4">O</span><span style="--i:5">L</span><span style="--i:6">O</span><span style="--i:7">G</span><span style="--i:8">Y</span></p>
 </main>
 </div>
 <section class="sv" id="studio" aria-label="Runeology Studio">
+<div class="doors">
+  <div class="door" id="book">
+   <img class="dimg cov" src="unsaid_cover.jpg" alt="The Unsaid by Runeology">
+   <div class="dt"><p class="dl red">New book</p><h3 class="ser">The Unsaid</h3><p class="bdesc">200 short insights into how people judge, influence and decide.</p><div class="db two"><a href="https://www.amazon.com/dp/B0HW4HQG6V" target="_blank" rel="noopener" class="dbtn red" data-buy="B0HW4HQG6V">Paperback</a><a href="https://www.amazon.com/dp/B0HW4HL269" target="_blank" rel="noopener" class="dbtn ghost" data-buy="B0HW4HL269">Kindle</a></div><p class="bavail">Available on Amazon worldwide</p></div>
+  </div>
+  <div class="door">
+   <img class="dimg vid cst" src="studio/chars/custom.png" alt="Custom character">
+   <div class="dt"><p class="dl">Service</p><h3>Custom Animated Videos</h3><div class="db"><span class="dp">from £59</span><a href="#videos" class="dbtn red">See videos</a></div></div>
+  </div>
+ </div>
+ <span id="videos"></span>
  <div class="hero2">
   <div class="h2l">
    <p class="tln gold">Custom videos made for you, or the full workflow to create your own.</p>
@@ -661,7 +711,7 @@ main{gap:12px!important}
     <p>Your own character, theme and movement, plus the full workflow to create videos on your own. Set up and guided one to one.</p></div>
     <a href="mailto:contact@runeology.net?subject=Full%20workflow&body=Hi%2C%20I%27m%20interested%20in%20the%20full%20animation%20workflow.">Get a quote</a>
   </div>
-  <h3 class="sh"><span>03</span>Questions</h3>
+  <h3 class="sh" id="faq"><span>03</span>Questions</h3>
   <div class="faq">
     <details><summary>How long does it take?</summary><p>Most videos are delivered within 3–5 days of receiving your script.</p></details>
     <details><summary>Do I need my own voiceover?</summary><p>No. Pick one of our voices, any ElevenLabs voice, or upload your own recording when you order.</p></details>
@@ -762,10 +812,14 @@ document.querySelectorAll('.vc').forEach(b=>b.addEventListener('click',()=>{if(c
 }
 </script>
 <script data-goatcounter="https://runeology.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script>addEventListener('load',()=>{if(innerWidth<=820){const p=document.querySelector('.plans'),g=p&&p.querySelector('.pop');if(g)p.scrollLeft=g.offsetLeft-(p.clientWidth-g.clientWidth)/2}})</script><script>addEventListener("load",()=>{const v=document.querySelector(".stage .mark svg");if(v&&v.pauseAnimations){v.pauseAnimations();v.setCurrentTime(0)}})</script><script>{const pv=document.querySelector('.pv'),b=document.querySelector('.pfs');if(b)b.addEventListener('click',e=>{e.stopPropagation();const v=document.getElementById('pvid');
+<script>addEventListener('load',()=>{if(innerWidth<=820){const p=document.querySelector('.plans'),g=p&&p.querySelector('.pop');if(g)p.scrollLeft=g.offsetLeft-(p.clientWidth-g.clientWidth)/2}})</script><script>{const pv=document.querySelector('.pv'),b=document.querySelector('.pfs');if(b)b.addEventListener('click',e=>{e.stopPropagation();const v=document.getElementById('pvid');
  if(document.fullscreenElement||document.webkitFullscreenElement){(document.exitFullscreen||document.webkitExitFullscreen).call(document);return}
  if(pv.requestFullscreen){pv.requestFullscreen().catch(()=>{if(v&&v.webkitEnterFullscreen)v.webkitEnterFullscreen()})}
  else if(pv.webkitRequestFullscreen){pv.webkitRequestFullscreen()}
  else if(v&&v.webkitEnterFullscreen){v.webkitEnterFullscreen()}
- if(v&&v.paused)v.play().catch(()=>{})});}</script></body>
+ if(v&&v.paused)v.play().catch(()=>{})});}</script><script>{const z=(Intl.DateTimeFormat().resolvedOptions().timeZone||''),L=(navigator.language||'').toLowerCase();
+const T={'Europe/London':'co.uk','Europe/Dublin':'co.uk','Europe/Guernsey':'co.uk','Europe/Jersey':'co.uk','Europe/Isle_of_Man':'co.uk','Europe/Berlin':'de','Europe/Vienna':'de','Europe/Zurich':'de','Europe/Luxembourg':'de','Europe/Paris':'fr','Europe/Brussels':'fr','Europe/Monaco':'fr','Europe/Madrid':'es','Atlantic/Canary':'es','Europe/Rome':'it','Europe/Amsterdam':'nl','Europe/Stockholm':'se','Europe/Warsaw':'pl','Asia/Tokyo':'co.jp','Asia/Kolkata':'in','Asia/Calcutta':'in','America/Sao_Paulo':'com.br','America/Mexico_City':'com.mx','America/Cancun':'com.mx','America/Monterrey':'com.mx','America/Tijuana':'com.mx','America/Merida':'com.mx','America/Chihuahua':'com.mx','America/Mazatlan':'com.mx','America/Hermosillo':'com.mx'};
+const CA=['Toronto','Vancouver','Edmonton','Winnipeg','Halifax','St_Johns','Regina','Montreal','Moncton','Whitehorse','Iqaluit','Yellowknife','Glace_Bay','Goose_Bay'];
+let d=T[z]||(z.startsWith('Australia/')?'com.au':CA.includes(z.split('/')[1])?'ca':(z.startsWith('America/')&&/^pt/.test(L)&&!z.includes('New_York'))?'com.br':'com');
+document.querySelectorAll('[data-buy]').forEach(a=>a.href='https://www.amazon.'+d+'/dp/'+a.dataset.buy);}</script></body>
 </html>
