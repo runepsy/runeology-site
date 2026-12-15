@@ -660,7 +660,7 @@ html{scroll-behavior:smooth}
 <div class="doors">
   <div class="door" id="book">
    <img class="dimg cov" src="unsaid_cover.jpg" alt="The Unsaid by Runeology">
-   <div class="dt"><p class="dl red">New book</p><h3 class="ser">The Unsaid</h3><div class="db two"><a href="#" target="_blank" rel="noopener" class="dbtn red" data-buy="paperback">Paperback · £12.99</a><a href="#" target="_blank" rel="noopener" class="dbtn ghost" data-buy="kindle">Kindle · £3.99</a></div></div>
+   <div class="dt"><p class="dl red">New book</p><h3 class="ser">The Unsaid</h3><div class="db two"><a href="https://www.amazon.com/dp/B0HW4HQG6V" target="_blank" rel="noopener" class="dbtn red" data-buy="B0HW4HQG6V">Paperback</a><a href="https://www.amazon.com/dp/B0HW4HL269" target="_blank" rel="noopener" class="dbtn ghost" data-buy="B0HW4HL269">Kindle</a></div></div>
   </div>
   <div class="door">
    <img class="dimg vid" src="studio/vex_h.jpg" alt="Animated video example">
@@ -818,5 +818,9 @@ document.querySelectorAll('.vc').forEach(b=>b.addEventListener('click',()=>{if(c
  if(pv.requestFullscreen){pv.requestFullscreen().catch(()=>{if(v&&v.webkitEnterFullscreen)v.webkitEnterFullscreen()})}
  else if(pv.webkitRequestFullscreen){pv.webkitRequestFullscreen()}
  else if(v&&v.webkitEnterFullscreen){v.webkitEnterFullscreen()}
- if(v&&v.paused)v.play().catch(()=>{})});}</script></body>
+ if(v&&v.paused)v.play().catch(()=>{})});}</script><script>{const z=(Intl.DateTimeFormat().resolvedOptions().timeZone||''),L=(navigator.language||'').toLowerCase();
+const T={'Europe/London':'co.uk','Europe/Dublin':'co.uk','Europe/Guernsey':'co.uk','Europe/Jersey':'co.uk','Europe/Isle_of_Man':'co.uk','Europe/Berlin':'de','Europe/Vienna':'de','Europe/Zurich':'de','Europe/Luxembourg':'de','Europe/Paris':'fr','Europe/Brussels':'fr','Europe/Monaco':'fr','Europe/Madrid':'es','Atlantic/Canary':'es','Europe/Rome':'it','Europe/Amsterdam':'nl','Europe/Stockholm':'se','Europe/Warsaw':'pl','Asia/Tokyo':'co.jp','Asia/Kolkata':'in','Asia/Calcutta':'in','America/Sao_Paulo':'com.br','America/Mexico_City':'com.mx','America/Cancun':'com.mx','America/Monterrey':'com.mx','America/Tijuana':'com.mx','America/Merida':'com.mx','America/Chihuahua':'com.mx','America/Mazatlan':'com.mx','America/Hermosillo':'com.mx'};
+const CA=['Toronto','Vancouver','Edmonton','Winnipeg','Halifax','St_Johns','Regina','Montreal','Moncton','Whitehorse','Iqaluit','Yellowknife','Glace_Bay','Goose_Bay'];
+let d=T[z]||(z.startsWith('Australia/')?'com.au':CA.includes(z.split('/')[1])?'ca':(z.startsWith('America/')&&/^pt/.test(L)&&!z.includes('New_York'))?'com.br':'com');
+document.querySelectorAll('[data-buy]').forEach(a=>a.href='https://www.amazon.'+d+'/dp/'+a.dataset.buy);}</script></body>
 </html>
